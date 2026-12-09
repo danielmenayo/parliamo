@@ -1,1 +1,1 @@
-{"name":"parliamo-worker","private":true,"version":"0.1.0","type":"module","dependencies":{"@block65/webcrypto-web-push":"^2.0.0"}}
+{"name":"parliamo-worker","private":true,"version":"0.1.0","type":"module","dependencies":{"@block65/webcrypto-web-push":"^2.0.0"},"devDependencies":{"@cloudflare/workers-types":"^5.20261207.1","typescript":"^7.0.2","wrangler":"^4.172.1"}}
