@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Parliamo!">
+  <rect width="512" height="512" rx="112" fill="#245E42"/>
+  <path d="M156 104h200c47 0 84 33 84 80v82c0 47-37 80-84 80H264l-92 66c-12 9-28 0-28-14v-54c-26-12-44-40-44-76v-84c0-47 37-80 84-80z" fill="#F5F3EA" transform="translate(-24 0)"/>
+  <path d="M200 296V152h74a50 50 0 0 1 0 100h-74" fill="none" stroke="#245E42" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)"/>
+  <circle cx="408" cy="132" r="26" fill="#B65D42"/>
+</svg>

@@ -1,0 +1,19 @@
+name = "parliamo-api"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Cron cada 15 min (el plan gratuito permite 5 cron triggers por cuenta; usamos 1).
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+ALLOWED_ORIGIN = "https://danielmenayo.github.io"
+VAPID_SUBJECT = "https://parliamo-api.parliamo-worker.workers.dev"
+# VAPID_PUBLIC es público (se puede versionar). VAPID_PRIVATE es SECRETO: `wrangler secret put VAPID_PRIVATE`.
+VAPID_PUBLIC = "BGNusTQRiX1rQwWtWzcuLrEMId2LskVSYCULgwLffND1sbB0IuEXVl799SaB018LfC5CptR2KbTg4Pw6GLUBNes"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "parliamo"
+database_id = "6672c48f-4a6a-4890-baa3-22b4ccc0af08"
+migrations_dir = "migrations"

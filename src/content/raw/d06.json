@@ -1,0 +1,125 @@
+{
+  "id": "d06", "day": 6,
+  "title": "Rutinas, horas y verbos frecuentes",
+  "objective": "Entender rutinas diarias, horas y los verbos andare, fare, venire y uscire en textos cortos.",
+  "prerequisites": ["d05"], "minutes": 90,
+  "words": [
+    ["svegliarsi", "despertarse", "Mi sveglio alle sette.", "Me despierto a las siete."],
+    ["colazione", "desayuno", "Faccio colazione al bar.", "Desayuno en el bar.", "la", "f"],
+    ["pranzo", "comida (mediodía)", "Il pranzo è alle una.", "La comida es a la una.", "il", "m"],
+    ["uscire", "salir", "Esco di casa alle otto.", "Salgo de casa a las ocho."],
+    ["tornare", "volver", "Torno alle sei.", "Vuelvo a las seis."],
+    ["andare", "ir", "Vado al lavoro in treno.", "Voy al trabajo en tren."],
+    ["fare", "hacer", "Cosa fai la sera?", "¿Qué haces por la noche?"],
+    ["venire", "venir", "Vieni con me?", "¿Vienes conmigo?"],
+    ["ora", "hora / ahora", "Che ora è?", "¿Qué hora es?", "l'", "f"],
+    ["presto", "temprano / pronto", "Mi alzo presto.", "Me levanto temprano."],
+    ["tardi", "tarde", "Arrivo tardi.", "Llego tarde."],
+    ["spesso", "a menudo", "Vado spesso al parco.", "Voy a menudo al parque."],
+    ["mai", "nunca", "Non mangio mai carne.", "Nunca como carne."],
+    ["di solito", "normalmente", "Di solito leggo la sera.", "Normalmente leo por la noche."],
+    ["settimana", "semana", "Questa settimana lavoro molto.", "Esta semana trabajo mucho.", "la", "f"],
+    ["lunedì", "lunes", "Lunedì lavoro.", "El lunes trabajo."],
+    ["sabato", "sábado", "Sabato sono libero.", "El sábado estoy libre."],
+    ["domenica", "domingo", "Domenica riposo.", "El domingo descanso.", "la", "f"],
+    ["mezzogiorno", "mediodía", "Mangio a mezzogiorno.", "Como a mediodía.", "il", "m"],
+    ["mezzanotte", "medianoche", "Dormo prima di mezzanotte.", "Duermo antes de medianoche.", "la", "f"]
+  ],
+  "explanation": {
+    "title": "Horas y verbos irregulares muy frecuentes",
+    "body": [
+      "La hora se dice con «essere» y el artículo: «Sono le sette» (son las siete); «È l'una» (es la una); «È mezzogiorno». Para «a las siete»: «alle sette»; «all'una».",
+      "Minutos: «e un quarto» (y cuarto), «e mezza» (y media), «meno un quarto» (menos cuarto). Ejemplo: «Sono le otto e mezza».",
+      "Verbos irregulares frecuentes en presente: andare (vado, vai, va, andiamo, andate, vanno), fare (faccio, fai, fa, facciamo, fate, fanno), venire (vengo, vieni, viene, veniamo, venite, vengono), uscire (esco, esci, esce, usciamo, uscite, escono).",
+      "Verbos reflexivos: mi sveglio (me despierto), ti svegli, si sveglia. El pronombre mi/ti/si aparece delante del verbo.",
+      "Adverbios de frecuencia: sempre (siempre), spesso (a menudo), di solito (normalmente), mai (nunca). Con «mai» se usa «non»: non mangio mai carne."
+    ],
+    "examples": [
+      {"it": "Sono le sette e mezza.", "es": "Son las siete y media."},
+      {"it": "Alle otto esco di casa.", "es": "A las ocho salgo de casa."},
+      {"it": "Vado al lavoro in treno.", "es": "Voy al trabajo en tren."},
+      {"it": "Non vado mai al cinema il lunedì.", "es": "Nunca voy al cine los lunes."},
+      {"it": "Mi sveglio alle sette.", "es": "Me despierto a las siete."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d06.r1", "title": "Un lunes cualquiera", "kind": "guided",
+      "text": "Il lunedì Paolo si sveglia alle sei e mezza. Di solito fa colazione al bar e poi va al lavoro in treno. A mezzogiorno mangia con i colleghi. Torna a casa tardi, verso le sette.",
+      "translation": "Los lunes Paolo se despierta a las seis y media. Normalmente desayuna en el bar y luego va al trabajo en tren. A mediodía come con los compañeros. Vuelve a casa tarde, hacia las siete.",
+      "glossary": [["si sveglia", "se despierta"], ["di solito", "normalmente"], ["colleghi", "compañeros de trabajo"], ["verso", "hacia"], ["tardi", "tarde"]],
+      "questions": [
+        ["¿A qué hora se despierta Paolo?", ["A las seis y media", "A las siete", "A las seis", "A las ocho"], 0, "detail", "«alle sei e mezza»."],
+        ["¿Cómo va al trabajo?", ["En tren", "En coche", "A pie", "En bici"], 0, "detail", "«va al lavoro in treno»."],
+        ["¿Con quién come al mediodía?", ["Con los compañeros", "Con su familia", "Solo", "Con un amigo"], 0, "detail", "«mangia con i colleghi»."]
+      ]
+    },
+    {
+      "id": "d06.r2", "title": "Fin de semana", "kind": "guided",
+      "text": "Il sabato Giulia non lavora. Non si sveglia mai presto e fa colazione a casa. Poi esce con gli amici e vanno al mercato. La domenica, invece, resta a casa e legge.",
+      "translation": "Los sábados Giulia no trabaja. Nunca se despierta temprano y desayuna en casa. Luego sale con los amigos y van al mercado. El domingo, en cambio, se queda en casa y lee.",
+      "glossary": [["non si sveglia mai", "nunca se despierta"], ["esce", "sale"], ["vanno", "van"], ["resta", "se queda"]],
+      "questions": [
+        ["¿Qué hace Giulia el sábado por la mañana?", ["Duerme hasta tarde y desayuna en casa", "Trabaja", "Va al mercado sola", "Lee"], 0, "inference", "No se despierta nunca temprano y desayuna en casa."],
+        ["¿Adónde va con los amigos?", ["Al mercado", "Al cine", "Al trabajo", "Al parque"], 0, "detail", "«vanno al mercato»."],
+        ["¿Qué hace el domingo?", ["Se queda en casa y lee", "Va al mercado", "Trabaja", "Viaja"], 0, "detail", "«resta a casa e legge»."]
+      ]
+    },
+    {
+      "id": "d06.u1", "title": "Una mañana rápida", "kind": "unseen",
+      "text": "Mi sveglio alle sette. Faccio colazione, poi esco di casa. Torno alle sei.",
+      "translation": "Me despierto a las siete. Desayuno, luego salgo de casa. Vuelvo a las seis.",
+      "glossary": [["mi sveglio", "me despierto"], ["colazione", "desayuno"], ["torno", "vuelvo"]],
+      "questions": [
+        ["¿A qué hora vuelve?", ["A las seis", "A las siete", "A las ocho", "A las cinco"], 0, "detail", "«Torno alle sei»."],
+        ["¿Qué hace antes de salir?", ["Desayuna", "Come", "Duerme", "Lee"], 0, "detail", "«Faccio colazione, poi esco»."],
+        ["¿A qué hora se despierta?", ["A las siete", "A las seis", "A las ocho", "A las nueve"], 0, "detail", "«alle sette»."],
+        ["¿Qué se deduce de su día?", ["Pasa el día fuera de casa", "No sale de casa", "Trabaja en casa", "Duerme todo el día"], 0, "inference", "Sale por la mañana y vuelve a las seis."],
+        ["¿De qué trata el texto?", ["De una rutina diaria", "De un viaje", "De una receta", "De unas compras"], 0, "global", "Cuenta su día."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d06.t1", "title": "Un día de Elena", "kind": "retry",
+    "text": "Elena si alza alle otto. Fa colazione e esce alle nove. A mezzogiorno mangia un panino in ufficio. La sera torna a casa e dorme presto.",
+    "translation": "Elena se levanta a las ocho. Desayuna y sale a las nueve. A mediodía come un bocadillo en la oficina. Por la noche vuelve a casa y duerme temprano.",
+    "glossary": [["si alza", "se levanta"], ["panino", "bocadillo"], ["presto", "temprano"]],
+    "questions": [
+      ["¿A qué hora sale de casa?", ["A las nueve", "A las ocho", "A las diez", "A las siete"], 0, "detail", "«esce alle nove»."],
+      ["¿Qué come a mediodía?", ["Un bocadillo", "Pasta", "Pizza", "Ensalada"], 0, "detail", "«un panino»."],
+      ["¿Dónde come?", ["En la oficina", "En casa", "En un bar", "En el parque"], 0, "detail", "«in ufficio»."],
+      ["¿Qué se deduce de la noche?", ["Se acuesta temprano", "Sale con amigos", "Trabaja hasta tarde", "Viaja"], 0, "inference", "«dorme presto»."],
+      ["¿De qué trata el texto?", ["De la rutina de Elena", "De un viaje", "De una fiesta", "De una compra"], 0, "global", "Cuenta el día de Elena."]
+    ]
+  },
+  "oral": [
+    {"it": "Mi sveglio alle sette e faccio colazione.", "es": "Me despierto a las siete y desayuno."},
+    {"it": "Di solito torno a casa alle sei.", "es": "Normalmente vuelvo a casa a las seis."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «tardi»?", "options": ["tarde", "temprano", "nunca", "siempre"], "answer": 0, "explanation": "Tardi = tarde (hora); presto = temprano.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["lunedì", "lunes"], ["sabato", "sábado"], ["domenica", "domingo"], ["settimana", "semana"]], "explanation": "Días y semana.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «mai»?", "options": ["nunca", "siempre", "a menudo", "mañana"], "answer": 0, "explanation": "Non… mai = nunca.", "tags": ["frecuencia"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «volver»", "answer": "tornare", "explanation": "Tornare = volver.", "tags": ["verbos"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «colazione»", "answer": "desayuno", "explanation": "La colazione = el desayuno.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga andare: io ___", "answer": "vado", "explanation": "Andare es irregular: vado.", "tags": ["irregulares"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga fare: noi ___", "answer": "facciamo", "explanation": "Fare: facciamo.", "tags": ["irregulares"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga uscire: io ___", "answer": "esco", "explanation": "Uscire: esco, esci, esce…", "tags": ["irregulares"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Sono le otto e mezza» es…", "options": ["las 8:30", "las 8:15", "las 7:30", "las 9:00"], "answer": 0, "explanation": "E mezza = y media.", "tags": ["hora"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa: «A las siete»", "text": "___ sette", "answer": "alle", "explanation": "A las = alle; a la una = all'una.", "tags": ["hora"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Non mangio mai carne", "Mangio mai carne", "Non mangio sempre carne"], "answer": 0, "explanation": "Con «mai» se usa «non» delante del verbo.", "tags": ["frecuencia"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «Normalmente vuelvo a las seis»", "tokens": ["Di", "alle", "solito", "sei", "torno"], "answer": "Di solito torno alle sei", "explanation": "Di solito torno alle sei.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Me despierto a las siete»", "answer": "Mi sveglio alle sette", "explanation": "Mi sveglio (reflexivo) alle sette.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Vado spesso al parco» significa…", "options": ["Voy a menudo al parque", "Voy siempre al parque", "Nunca voy al parque", "Voy al parque mañana"], "answer": 0, "explanation": "Spesso = a menudo.", "tags": ["frecuencia"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Mi sveglio alle sette.", "answer": "Mi sveglio alle sette", "explanation": "Mi sveglio alle sette.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Torno a casa tardi.", "answer": "Torno a casa tardi", "explanation": "Torno a casa tardi.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "conjugate", "prompt": "Conjuga venire: tu ___", "answer": "vieni", "explanation": "Venire: vengo, vieni, viene…", "tags": ["irregulares"]},
+    {"block": "reinforce", "type": "conjugate", "prompt": "Conjuga andare: loro ___", "answer": "vanno", "explanation": "Loro vanno.", "tags": ["irregulares"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«È l'una» significa…", "options": ["Es la una", "Son las once", "Es medianoche", "Son las dos"], "answer": 0, "explanation": "L'una = la una.", "tags": ["hora"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «temprano»", "answer": "presto", "explanation": "Presto = temprano.", "tags": ["tiempo"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["sempre", "siempre"], ["spesso", "a menudo"], ["mai", "nunca"], ["di solito", "normalmente"]], "explanation": "Frecuencia.", "tags": ["frecuencia"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Non mangio ___ carne.", "answer": "mai", "explanation": "Non… mai = nunca.", "tags": ["frecuencia"]}
+  ]
+}

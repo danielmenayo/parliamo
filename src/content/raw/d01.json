@@ -1,0 +1,127 @@
+{
+  "id": "d01", "day": 1,
+  "title": "Diagnóstico, cognados y saludos",
+  "objective": "Identificar quién, dónde y qué ocurre en un texto muy breve, apoyándote en cognados y palabras de uso diario.",
+  "prerequisites": ["diag"], "minutes": 90,
+  "words": [
+    ["oggi", "hoy", "Oggi sono a casa.", "Hoy estoy en casa."],
+    ["domani", "mañana", "Domani incontro un amico.", "Mañana me encuentro con un amigo."],
+    ["ieri", "ayer", "Ieri era lunedì.", "Ayer era lunes."],
+    ["anche", "también", "Anche Anna è a casa.", "Anna también está en casa."],
+    ["sempre", "siempre", "Luca è sempre qui.", "Luca siempre está aquí."],
+    ["ancora", "todavía / otra vez", "Non lavoro ancora.", "Todavía no trabajo."],
+    ["niente", "nada", "Qui non c'è niente.", "Aquí no hay nada."],
+    ["qui", "aquí", "Il libro è qui.", "El libro está aquí."],
+    ["lì", "allí", "Il mio amico è lì.", "Mi amigo está allí."],
+    ["dove", "dónde", "Dove vivi?", "¿Dónde vives?"],
+    ["quando", "cuándo", "Quando arrivi?", "¿Cuándo llegas?"],
+    ["perché", "por qué / porque", "Perché sei qui?", "¿Por qué estás aquí?"],
+    ["ciao", "hola / adiós", "Ciao, Luca!", "¡Hola, Luca!"],
+    ["buongiorno", "buenos días", "Buongiorno, signora!", "¡Buenos días, señora!"],
+    ["grazie", "gracias", "Grazie, sei gentile.", "Gracias, eres amable."],
+    ["per favore", "por favor", "Un caffè, per favore.", "Un café, por favor."],
+    ["lavoro", "trabajo", "Il lavoro è in centro.", "El trabajo está en el centro.", "il", "m"],
+    ["casa", "casa", "La casa è grande.", "La casa es grande.", "la", "f"],
+    ["amico", "amigo", "L'amico di Luca è qui.", "El amigo de Luca está aquí.", "l'", "m"],
+    ["città", "ciudad", "La città è bella.", "La ciudad es bonita.", "la", "f"]
+  ],
+  "explanation": {
+    "title": "Cognados: pistas, no reglas",
+    "body": [
+      "El italiano y el español comparten mucho vocabulario de origen latino. Esas coincidencias te ayudan a entender textos desde el primer día, pero son tendencias, no reglas universales.",
+      "Patrones frecuentes: -zione ↔ -ción (informazione = información, situazione = situación); -ale ↔ -al (nazionale = nacional); -ibile ↔ -ible (possibile = posible); -ante ↔ -ante (importante = importante).",
+      "Cuidado con los falsos amigos: burro significa «mantequilla» y salire significa «subir». Cuando una palabra no encaje en el contexto, desconfía del parecido.",
+      "«Mi chiamo Luca» («me llamo Luca») es una fórmula de presentación: apréndela entera, todavía no hace falta conjugar el verbo.",
+      "Palabras clave para orientarte en cualquier texto: oggi, domani, ieri, anche, quindi, invece, niente, ancora, bisogno."
+    ],
+    "examples": [
+      {"it": "informazione", "es": "información"},
+      {"it": "situazione", "es": "situación"},
+      {"it": "importante", "es": "importante"},
+      {"it": "possibile", "es": "posible"},
+      {"it": "nazionale", "es": "nacional"},
+      {"it": "Mi chiamo Luca.", "es": "Me llamo Luca."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d01.r1", "title": "Luca se presenta", "kind": "guided",
+      "text": "Ciao! Mi chiamo Luca. Vivo a Roma e lavoro in un ufficio. Oggi sono a casa perché non lavoro. Domani incontro un amico in città.",
+      "translation": "¡Hola! Me llamo Luca. Vivo en Roma y trabajo en una oficina. Hoy estoy en casa porque no trabajo. Mañana me encuentro con un amigo en la ciudad.",
+      "glossary": [["vivo", "vivo"], ["ufficio", "oficina"], ["incontro", "me encuentro con"], ["perché", "porque"], ["città", "ciudad"]],
+      "questions": [
+        ["¿Dónde vive Luca?", ["En Roma", "En Milán", "En Florencia", "En Turín"], 0, "detail", "«Vivo a Roma»."],
+        ["¿Por qué está hoy en casa?", ["Porque hoy no trabaja", "Porque está enfermo", "Porque llueve", "Porque está de viaje"], 0, "detail", "«Oggi sono a casa perché non lavoro»."],
+        ["¿Cuándo ve a su amigo?", ["Mañana", "Hoy", "Ayer", "Nunca"], 0, "detail", "«Domani incontro un amico»."]
+      ]
+    },
+    {
+      "id": "d01.r2", "title": "Marco y Anna", "kind": "guided",
+      "text": "Ciao, sono Marco. Oggi sono in città con un amico. Lui lavora qui, ma io domani sono a casa. Anche Anna è a casa, perché oggi non lavora.",
+      "translation": "Hola, soy Marco. Hoy estoy en la ciudad con un amigo. Él trabaja aquí, pero yo mañana estoy en casa. Anna también está en casa, porque hoy no trabaja.",
+      "glossary": [["lui", "él"], ["qui", "aquí"], ["ma", "pero"], ["anche", "también"]],
+      "questions": [
+        ["¿Con quién está Marco hoy en la ciudad?", ["Con un amigo", "Con Anna", "Solo", "Con su jefe"], 0, "detail", "«Oggi sono in città con un amico»."],
+        ["¿Qué hace el amigo?", ["Trabaja en la ciudad", "Está en casa", "Viaja", "Estudia"], 0, "detail", "«Lui lavora qui»."],
+        ["¿Qué se deduce de Anna?", ["Hoy tiene el día libre", "Está enferma", "Vive en otra ciudad", "Trabaja con Marco"], 0, "inference", "Está en casa porque «oggi non lavora»."]
+      ]
+    },
+    {
+      "id": "d01.u1", "title": "Anna en Milán", "kind": "unseen",
+      "text": "Mi chiamo Anna. Vivo a Milano. Oggi lavoro in centro. Domani sono a casa con un'amica.",
+      "translation": "Me llamo Anna. Vivo en Milán. Hoy trabajo en el centro. Mañana estoy en casa con una amiga.",
+      "glossary": [["centro", "centro"], ["amica", "amiga"]],
+      "questions": [
+        ["¿Dónde vive Anna?", ["En Milán", "En Roma", "En Venecia", "En Bolonia"], 0, "detail", "«Vivo a Milano»."],
+        ["¿Dónde trabaja hoy?", ["En el centro", "En casa", "En una escuela", "En otra ciudad"], 0, "detail", "«Oggi lavoro in centro»."],
+        ["¿Con quién estará mañana?", ["Con una amiga", "Con un amigo", "Con su familia", "Sola"], 0, "detail", "«con un'amica»: una amiga."],
+        ["¿Qué se deduce sobre mañana?", ["Mañana no trabaja fuera de casa", "Mañana trabaja en el centro", "Mañana viaja a Roma", "Mañana va a la escuela"], 0, "inference", "Estará en casa, no en el centro."],
+        ["¿De qué trata el texto?", ["De una persona que cuenta dónde vive y qué hace hoy y mañana", "De un viaje largo", "De una receta", "De una noticia"], 0, "global", "Anna se presenta y cuenta su hoy y su mañana."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d01.t1", "title": "Paolo en Turín", "kind": "retry",
+    "text": "Mi chiamo Paolo. Vivo a Torino. Oggi sono in città e lavoro in un negozio. Domani sono a casa con un amico.",
+    "translation": "Me llamo Paolo. Vivo en Turín. Hoy estoy en la ciudad y trabajo en una tienda. Mañana estoy en casa con un amigo.",
+    "glossary": [["negozio", "tienda"]],
+    "questions": [
+      ["¿Dónde vive Paolo?", ["En Turín", "En Roma", "En Génova", "En Pisa"], 0, "detail", "«Vivo a Torino»."],
+      ["¿Dónde trabaja hoy?", ["En una tienda", "En una oficina", "En casa", "En una escuela"], 0, "detail", "«lavoro in un negozio»."],
+      ["¿Con quién estará en casa mañana?", ["Con un amigo", "Con una amiga", "Con su hermano", "Solo"], 0, "detail", "«con un amico»."],
+      ["¿Qué hace Paolo mañana?", ["Se queda en casa", "Va al trabajo", "Viaja", "Va a la escuela"], 0, "inference", "«Domani sono a casa»."],
+      ["¿De qué trata el texto?", ["De dónde vive y qué hace Paolo", "De un viaje", "De comida", "De un accidente"], 0, "global", "Paolo cuenta su situación."]
+    ]
+  },
+  "oral": [
+    {"it": "Ciao! Mi chiamo Luca.", "es": "¡Hola! Me llamo Luca."},
+    {"it": "Domani incontro un amico in città.", "es": "Mañana me encuentro con un amigo en la ciudad."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «ieri»?", "options": ["ayer", "hoy", "mañana", "siempre"], "answer": 0, "explanation": "Ieri = ayer. Oggi = hoy y domani = mañana.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «perché»?", "options": ["por qué / porque", "cuándo", "dónde", "todavía"], "answer": 0, "explanation": "Perché sirve para preguntar (¿por qué?) y para responder (porque).", "tags": ["conectores"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «mañana»", "answer": "domani", "explanation": "Mañana = domani.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona cada palabra con su significado", "pairs": [["oggi", "hoy"], ["domani", "mañana"], ["ieri", "ayer"], ["sempre", "siempre"]], "explanation": "Oggi, domani, ieri y sempre son palabras clave de tiempo.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "cloze", "prompt": "Completa: «No hay nada aquí»", "text": "Qui non c'è ___.", "answer": "niente", "explanation": "Niente = nada; en italiano se usa con non: non c'è niente.", "tags": ["negación"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «buenos días»", "answer": "buongiorno", "explanation": "Buongiorno = buenos días (se escribe junto).", "tags": ["saludos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «ancora» en «Non lavoro ancora»?", "options": ["todavía", "siempre", "nunca", "después"], "answer": 0, "explanation": "Non… ancora = todavía no. Ancora también puede significar «otra vez».", "tags": ["tiempo"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Informazione» significa…", "options": ["información", "formación", "inflación", "informe"], "answer": 0, "explanation": "-zione ↔ -ción: informazione = información.", "tags": ["cognados"]},
+    {"block": "grammar", "type": "mcq", "prompt": "¿Cuál es el significado de «possibile»?", "options": ["posible", "imposible", "pasible", "probable"], "answer": 0, "explanation": "-ibile ↔ -ible: possibile = posible.", "tags": ["cognados"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Falso amigo: «burro» en italiano significa…", "options": ["mantequilla", "burro (animal)", "tonto", "pan"], "answer": 0, "explanation": "Burro = mantequilla. No te fíes solo del parecido.", "tags": ["falsos amigos"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa la fórmula de presentación", "text": "Mi ___ Luca.", "answer": "chiamo", "explanation": "«Mi chiamo» = me llamo. Es una fórmula: de momento apréndela entera.", "tags": ["presentación"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Qué escritura es correcta?", "options": ["Perché lavori?", "Perche lavori?", "Perchè lavori?"], "answer": 0, "explanation": "Perché lleva acento agudo (é). Las tildes italianas cuentan: no se ignoran.", "tags": ["ortografía"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena la frase: «Mañana me encuentro con un amigo»", "tokens": ["amico", "Domani", "un", "incontro"], "answer": "Domani incontro un amico", "explanation": "Domani incontro un amico.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Hoy trabajo»", "answer": "Oggi lavoro", "variants": ["Lavoro oggi"], "explanation": "Oggi lavoro. El pronombre «yo» no hace falta.", "tags": ["producción"]},
+    {"block": "practice", "type": "translate", "prompt": "Escribe en español: «niente»", "answer": "nada", "explanation": "Niente = nada.", "tags": ["vocab"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Oggi sono a casa.", "answer": "Oggi sono a casa", "explanation": "Oggi sono a casa = hoy estoy en casa.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Domani incontro un amico in città.", "answer": "Domani incontro un amico in città", "variants": ["Domani incontro un amico in citta"], "explanation": "Atención al acento de città (à).", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «quando»?", "options": ["cuándo", "dónde", "quién", "cuánto"], "answer": 0, "explanation": "Quando = cuándo; dove = dónde.", "tags": ["tiempo"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «aquí»", "answer": "qui", "explanation": "Qui = aquí; lì (con acento) = allí.", "tags": ["lugar"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["dove", "dónde"], ["quando", "cuándo"], ["anche", "también"], ["niente", "nada"]], "explanation": "Palabras interrogativas y conectores básicos.", "tags": ["conectores"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa: «Mañana estoy en casa»", "text": "___ sono a casa.", "answer": "Domani", "explanation": "Domani = mañana.", "tags": ["tiempo"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Nazionale» significa…", "options": ["nacional", "natural", "nacido", "nativo"], "answer": 0, "explanation": "-ale ↔ -al: nazionale = nacional.", "tags": ["cognados"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Cuál es el sentido de «Anche Anna è a casa»?", "options": ["Anna también está en casa", "Anna no está en casa", "Anna siempre está en casa", "Anna está en la ciudad"], "answer": 0, "explanation": "Anche = también.", "tags": ["conectores"]}
+  ]
+}

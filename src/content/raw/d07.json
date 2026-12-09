@@ -1,0 +1,123 @@
+{
+  "id": "d07", "day": 7,
+  "title": "Evaluación y refuerzo",
+  "objective": "Consolidar la primera semana, practicar estrategias de lectura y superar una evaluación con un texto nuevo.",
+  "prerequisites": ["d06"], "minutes": 90,
+  "words": [
+    ["bene", "bien", "Sto bene.", "Estoy bien."],
+    ["male", "mal", "Non sto male.", "No estoy mal."],
+    ["grande", "grande", "La città è grande.", "La ciudad es grande."],
+    ["piccolo", "pequeño", "Il negozio è piccolo.", "La tienda es pequeña."],
+    ["nuovo", "nuevo", "Ho un telefono nuovo.", "Tengo un teléfono nuevo."],
+    ["vecchio", "viejo", "Il libro è vecchio.", "El libro es viejo."],
+    ["bello", "bonito", "Che bello!", "¡Qué bonito!"],
+    ["brutto", "feo / malo (tiempo)", "Oggi il tempo è brutto.", "Hoy hace mal tiempo."],
+    ["buono", "bueno / rico", "La pizza è buona.", "La pizza está rica."],
+    ["aperto", "abierto", "Il bar è aperto.", "El bar está abierto."],
+    ["vicino", "cerca", "La stazione è vicino.", "La estación está cerca."],
+    ["lontano", "lejos", "Casa mia è lontano.", "Mi casa está lejos."],
+    ["tutto", "todo", "Ho tutto qui.", "Lo tengo todo aquí."],
+    ["qualcosa", "algo", "Vuoi qualcosa?", "¿Quieres algo?"],
+    ["nessuno", "nadie / ninguno", "Qui non c'è nessuno.", "Aquí no hay nadie."],
+    ["già", "ya", "Ho già mangiato.", "Ya he comido."],
+    ["davvero", "de verdad", "È davvero bello.", "Es muy bonito de verdad."],
+    ["forse", "quizá", "Forse domani piove.", "Quizá mañana llueva."]
+  ],
+  "explanation": {
+    "title": "Estrategias para leer sin traducir palabra por palabra",
+    "body": [
+      "1) Busca primero quién, dónde y cuándo: nombres, lugares y marcas de tiempo (oggi, domani, ieri). Con eso ya tienes la idea global.",
+      "2) Fíjate en los conectores: ma / però (contraste), quindi (consecuencia), perché (causa), prima / poi / dopo (orden).",
+      "3) Las terminaciones verbales te dicen quién actúa (-o yo, -iamo nosotros, -ano ellos), aunque falte el pronombre.",
+      "4) Si una palabra no la conoces, mira el contexto y los cognados antes de recurrir al glosario. Guarda solo las palabras útiles.",
+      "5) En inferencias, la respuesta no está escrita: se deduce de dos datos del texto (por ejemplo: «sin paraguas» + «pelo mojado» = probablemente llovió).",
+      "Hoy repasas lo de la semana (essere/avere, artículos, presente, conectores, horas) con una evaluación final con texto nuevo y sin ayudas."
+    ],
+    "examples": [
+      {"it": "Oggi Elena non lavora.", "es": "Hoy Elena no trabaja."},
+      {"it": "Ha tempo per leggere, ma prima va al mercato.", "es": "Tiene tiempo para leer, pero primero va al mercado."},
+      {"it": "La pizza è davvero buona.", "es": "La pizza está muy rica de verdad."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d07.r1", "title": "Un sábado en el pueblo", "kind": "guided",
+      "text": "Sabato Marco va al mercato con sua sorella. Il mercato è vicino a casa, ma è molto grande. Comprano pane, formaggio e qualcosa di dolce. Poi tornano a casa e mangiano insieme.",
+      "translation": "El sábado Marco va al mercado con su hermana. El mercado está cerca de casa, pero es muy grande. Compran pan, queso y algo dulce. Luego vuelven a casa y comen juntos.",
+      "glossary": [["sua sorella", "su hermana"], ["vicino a casa", "cerca de casa"], ["formaggio", "queso"], ["qualcosa di dolce", "algo dulce"], ["tornano", "vuelven"]],
+      "questions": [
+        ["¿Con quién va Marco al mercado?", ["Con su hermana", "Con un amigo", "Solo", "Con sus padres"], 0, "detail", "«con sua sorella»."],
+        ["¿Qué compran?", ["Pan, queso y algo dulce", "Solo pan", "Fruta y carne", "Nada"], 0, "detail", "«pane, formaggio e qualcosa di dolce»."],
+        ["¿Qué hacen después de comprar?", ["Vuelven a casa y comen", "Van al cine", "Trabajan", "Viajan"], 0, "detail", "«tornano a casa e mangiano insieme»."]
+      ]
+    },
+    {
+      "id": "d07.r2", "title": "Un mensaje", "kind": "guided",
+      "text": "Ciao Anna, sono già in stazione, ma il treno è in ritardo. Forse arrivo tardi, quindi non aspettarmi per la cena. Mangia pure tutto! A domani. Luca",
+      "translation": "Hola Anna, ya estoy en la estación, pero el tren va con retraso. Quizá llegue tarde, así que no me esperes para la cena. ¡Come todo sin problema! Hasta mañana. Luca",
+      "glossary": [["in ritardo", "con retraso"], ["forse", "quizá"], ["non aspettarmi", "no me esperes"], ["pure", "sin problema"]],
+      "questions": [
+        ["¿Dónde está Luca?", ["En la estación", "En casa", "En el trabajo", "En el tren, ya llegado"], 0, "detail", "«sono già in stazione»."],
+        ["¿Por qué podría llegar tarde?", ["El tren va con retraso", "Tiene trabajo", "Está enfermo", "Hay huelga"], 0, "detail", "«il treno è in ritardo»."],
+        ["¿Qué pide a Anna?", ["Que no le espere para cenar", "Que le recoja", "Que llame", "Que compre billetes"], 0, "inference", "«non aspettarmi per la cena»."]
+      ]
+    },
+    {
+      "id": "d07.u1", "title": "Elena y el mercado", "kind": "unseen",
+      "text": "Oggi Elena non lavora. Ha tempo per leggere, ma prima va al mercato con sua sorella.",
+      "translation": "Hoy Elena no trabaja. Tiene tiempo para leer, pero primero va al mercado con su hermana.",
+      "glossary": [["prima", "antes"], ["sorella", "hermana"]],
+      "questions": [
+        ["¿Qué hace antes de leer?", ["Va al mercado con su hermana", "Trabaja", "Cocina", "Duerme"], 0, "detail", "«prima va al mercato con sua sorella»."],
+        ["¿Trabaja hoy?", ["No", "Sí", "Solo por la mañana", "No se sabe"], 0, "detail", "«Oggi Elena non lavora»."],
+        ["¿Con quién va al mercado?", ["Con su hermana", "Con su madre", "Sola", "Con un amigo"], 0, "detail", "«con sua sorella»."],
+        ["¿Qué se deduce sobre su día?", ["Es un día libre y tranquilo", "Tiene mucha prisa", "Está enferma", "Viaja"], 0, "inference", "No trabaja y tiene tiempo para leer."],
+        ["¿Qué hará después del mercado?", ["Probablemente leerá", "Irá a trabajar", "Dormirá", "Viajará"], 0, "inference", "Tiene tiempo para leer; el mercado va antes."],
+        ["¿De qué trata el texto?", ["De un día libre de Elena", "De una receta", "De un viaje", "De una compra de ropa"], 0, "global", "Describe un día libre."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d07.t1", "title": "Un día libre de Paolo", "kind": "retry",
+    "text": "Oggi Paolo ha un giorno libero. Prima va in palestra con un amico, poi cucina qualcosa di buono. La sera guarda un film e dorme presto.",
+    "translation": "Hoy Paolo tiene un día libre. Primero va al gimnasio con un amigo, luego cocina algo rico. Por la noche ve una película y duerme temprano.",
+    "glossary": [["palestra", "gimnasio"], ["qualcosa di buono", "algo rico"], ["guarda", "mira"]],
+    "questions": [
+      ["¿Adónde va primero?", ["Al gimnasio", "Al mercado", "Al cine", "A la oficina"], 0, "detail", "«Prima va in palestra»."],
+      ["¿Con quién va?", ["Con un amigo", "Con su hermana", "Solo", "Con su jefe"], 0, "detail", "«con un amico»."],
+      ["¿Qué hace por la noche?", ["Ve una película y duerme temprano", "Cocina", "Trabaja", "Sale a cenar"], 0, "detail", "«guarda un film e dorme presto»."],
+      ["¿Qué se deduce?", ["No trabaja hoy", "Está enfermo", "Está de viaje", "Tiene mucha prisa"], 0, "inference", "«un giorno libero»."],
+      ["¿De qué trata el texto?", ["De un día libre", "De una receta", "De un viaje", "De una noticia"], 0, "global", "Un día libre de Paolo."]
+    ]
+  },
+  "oral": [
+    {"it": "Oggi Elena non lavora e ha tempo per leggere.", "es": "Hoy Elena no trabaja y tiene tiempo para leer."},
+    {"it": "Prima vado al mercato, poi torno a casa.", "es": "Primero voy al mercado, luego vuelvo a casa."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["grande", "grande"], ["piccolo", "pequeño"], ["nuovo", "nuevo"], ["vecchio", "viejo"]], "explanation": "Adjetivos opuestos.", "tags": ["adjetivos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «vicino»?", "options": ["cerca", "lejos", "abierto", "nuevo"], "answer": 0, "explanation": "Vicino = cerca; lontano = lejos.", "tags": ["lugar"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «già»?", "options": ["ya", "nunca", "todavía", "quizá"], "answer": 0, "explanation": "Già = ya; non… ancora = todavía no.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «quizá»", "answer": "forse", "explanation": "Forse = quizá.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «nessuno»", "answer": "nadie", "variants": ["ninguno"], "explanation": "Nessuno = nadie / ninguno.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con essere", "text": "La pizza ___ buona.", "answer": "è", "explanation": "È (con acento) = es/está.", "tags": ["essere", "ortografía"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con avere", "text": "Marta ___ tempo oggi.", "answer": "ha", "explanation": "Lei ha = ella tiene.", "tags": ["avere"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga mangiare: voi ___", "answer": "mangiate", "explanation": "Voi mangiate.", "tags": ["presente"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Elige el artículo: ___ studenti", "options": ["gli", "i", "le", "lo"], "answer": 0, "explanation": "Gli studenti: plural de lo studente.", "tags": ["artículos"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Non ho fame, ma ho sete", "Non sono fame, ma sono sete", "Ho non fame, ma ho sete"], "answer": 0, "explanation": "Avere para sensaciones; non delante del verbo.", "tags": ["avere", "negación"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «El mercado está cerca de casa»", "tokens": ["Il", "mercato", "è", "vicino", "a", "casa"], "answer": "Il mercato è vicino a casa", "explanation": "Il mercato è vicino a casa.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Hoy no trabajo»", "answer": "Oggi non lavoro", "variants": ["Non lavoro oggi"], "explanation": "Non delante del verbo.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Forse arrivo tardi» significa…", "options": ["Quizá llegue tarde", "Siempre llego tarde", "Llego temprano", "No llego"], "answer": 0, "explanation": "Forse = quizá.", "tags": ["lectura"]},
+    {"block": "practice", "type": "mcq", "prompt": "En «Sono stanco, quindi dormo», ¿qué expresa «quindi»?", "options": ["Una consecuencia", "Un contraste", "Una pregunta", "Un lugar"], "answer": 0, "explanation": "Quindi = por tanto.", "tags": ["conectores"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Oggi Elena non lavora.", "answer": "Oggi Elena non lavora", "explanation": "Oggi Elena non lavora.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Prima vado al mercato.", "answer": "Prima vado al mercato", "explanation": "Prima vado al mercato.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «lontano»?", "options": ["lejos", "cerca", "tarde", "nunca"], "answer": 0, "explanation": "Lontano = lejos.", "tags": ["lugar"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «todo»", "answer": "tutto", "explanation": "Tutto = todo.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con avere", "text": "Loro ___ fretta.", "answer": "hanno", "explanation": "Loro hanno.", "tags": ["avere"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Il bar è ___ (abierto).", "answer": "aperto", "explanation": "Aperto = abierto.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["bene", "bien"], ["male", "mal"], ["bello", "bonito"], ["buono", "bueno"]], "explanation": "Valoraciones.", "tags": ["adjetivos"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Ho già mangiato» significa…", "options": ["Ya he comido", "Todavía no he comido", "Voy a comer", "No como"], "answer": 0, "explanation": "Già = ya.", "tags": ["tiempo"]}
+  ]
+}

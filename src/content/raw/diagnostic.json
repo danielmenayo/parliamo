@@ -1,0 +1,36 @@
+{
+  "id": "diag",
+  "title": "Diagnóstico inicial",
+  "readings": [
+    {
+      "id": "diag.r1",
+      "title": "Texto A",
+      "kind": "diagnostic",
+      "text": "Ciao, sono Paolo. Abito a Torino con mia moglie e i miei due figli. La mattina prendo il treno per andare in ufficio. Il sabato andiamo spesso al mercato.",
+      "translation": "Hola, soy Paolo. Vivo en Turín con mi mujer y mis dos hijos. Por la mañana cojo el tren para ir a la oficina. Los sábados vamos a menudo al mercado.",
+      "glossary": [["abito", "vivo"], ["moglie", "mujer, esposa"], ["figli", "hijos"], ["spesso", "a menudo"]],
+      "questions": [
+        ["¿Dónde vive Paolo?", ["En Turín", "En Roma", "En Milán", "En Nápoles"], 0, "detail", "«Abito a Torino»: Torino es Turín."],
+        ["¿Con quién vive?", ["Con su mujer y dos hijos", "Con sus padres", "Solo", "Con un amigo"], 0, "detail", "«con mia moglie e i miei due figli»."],
+        ["¿Cómo va a la oficina?", ["En tren", "En coche", "A pie", "En autobús"], 0, "detail", "«prendo il treno»: tren."],
+        ["¿De qué trata el texto, en general?", ["De la vida cotidiana de una persona y su familia", "De un viaje de vacaciones", "De una receta", "De una noticia deportiva"], 0, "global", "Paolo se presenta y describe su rutina."],
+        ["¿Qué se puede deducir sobre el trabajo de Paolo?", ["Trabaja fuera de casa, en una oficina", "Trabaja siempre desde casa", "No trabaja", "Trabaja en el mercado"], 0, "inference", "Va en tren a la oficina por la mañana, así que trabaja fuera de casa."]
+      ]
+    },
+    {
+      "id": "diag.r2",
+      "title": "Texto B",
+      "kind": "diagnostic",
+      "text": "Domenica scorsa avevo programmato una gita al lago, ma ha cominciato a piovere e siamo rimasti in casa. Mia sorella ha preparato una torta e abbiamo giocato a carte tutto il pomeriggio. Alla fine, nonostante il tempo, è stata una bella giornata.",
+      "translation": "El domingo pasado había planeado una excursión al lago, pero empezó a llover y nos quedamos en casa. Mi hermana preparó una tarta y jugamos a las cartas toda la tarde. Al final, a pesar del tiempo, fue un buen día.",
+      "glossary": [["gita", "excursión"], ["piovere", "llover"], ["torta", "tarta"], ["nonostante", "a pesar de"]],
+      "questions": [
+        ["¿Qué había planeado la persona que habla?", ["Una excursión al lago", "Una cena en un restaurante", "Un viaje a Roma", "Ir al cine"], 0, "global", "«una gita al lago»."],
+        ["¿Por qué se quedaron en casa?", ["Porque empezó a llover", "Porque estaban enfermos", "Porque era tarde", "Porque no tenían coche"], 0, "detail", "«ha cominciato a piovere»."],
+        ["¿Quién preparó la tarta?", ["Su hermana", "Su madre", "Él mismo", "Un amigo"], 0, "detail", "«Mia sorella ha preparato una torta»."],
+        ["¿Qué hicieron por la tarde?", ["Jugaron a las cartas", "Vieron la televisión", "Fueron al mercado", "Durmieron"], 0, "detail", "«abbiamo giocato a carte tutto il pomeriggio»."],
+        ["¿Cómo valora el día al final?", ["Positivamente, a pesar de la lluvia", "Fue un día horrible", "Fue aburrido", "No lo valora"], 0, "inference", "«è stata una bella giornata» pese al mal tiempo (nonostante il tempo)."]
+      ]
+    }
+  ]
+}

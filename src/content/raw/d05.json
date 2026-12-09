@@ -1,0 +1,125 @@
+{
+  "id": "d05", "day": 5,
+  "title": "Conectores, preguntas y números",
+  "objective": "Entender preguntas básicas, conectores que ordenan ideas y números hasta cien.",
+  "prerequisites": ["d04"], "minutes": 90,
+  "words": [
+    ["chi", "quién", "Chi è lui?", "¿Quién es él?"],
+    ["come", "cómo / como", "Come stai?", "¿Cómo estás?"],
+    ["quanto", "cuánto", "Quanto costa?", "¿Cuánto cuesta?"],
+    ["quale", "cuál", "Quale libro leggi?", "¿Qué libro lees?"],
+    ["cosa", "qué / cosa", "Cosa fai oggi?", "¿Qué haces hoy?", "la", "f"],
+    ["però", "sin embargo / pero", "Sono stanco, però vado.", "Estoy cansado, pero voy."],
+    ["invece", "en cambio", "Io lavoro, lui invece dorme.", "Yo trabajo, él en cambio duerme."],
+    ["allora", "entonces", "Allora andiamo!", "¡Entonces vamos!"],
+    ["poi", "después / luego", "Mangio e poi esco.", "Como y luego salgo."],
+    ["prima", "antes", "Prima mangio, poi leggo.", "Primero como, luego leo."],
+    ["dopo", "después de", "Dopo cena leggo.", "Después de cenar leo."],
+    ["mentre", "mientras", "Mentre cucino, ascolto musica.", "Mientras cocino, escucho música."],
+    ["uno", "uno", "Ho uno zaino.", "Tengo una mochila."],
+    ["due", "dos", "Ci sono due negozi.", "Hay dos tiendas."],
+    ["tre", "tres", "Abbiamo tre libri.", "Tenemos tres libros."],
+    ["cinque", "cinco", "Sono le cinque.", "Son las cinco."],
+    ["dieci", "diez", "Aspetto dieci minuti.", "Espero diez minutos."],
+    ["venti", "veinte", "Costa venti euro.", "Cuesta veinte euros."],
+    ["cento", "cien", "Ci sono cento persone.", "Hay cien personas."],
+    ["chiuso", "cerrado", "Il museo è chiuso.", "El museo está cerrado."]
+  ],
+  "explanation": {
+    "title": "Preguntar, conectar ideas y contar",
+    "body": [
+      "Palabras interrogativas: chi (quién), cosa / che cosa (qué), dove (dónde), quando (cuándo), come (cómo), perché (por qué), quanto/a/i/e (cuánto), quale/i (cuál).",
+      "Conectores de orden: prima (antes), poi (luego), dopo (después), mentre (mientras), allora (entonces). Te dicen en qué orden ocurren las cosas.",
+      "Conectores de contraste: ma (pero), però (sin embargo), invece (en cambio). Anticipan que viene una información distinta a la esperada.",
+      "Números: 1 uno, 2 due, 3 tre, 4 quattro, 5 cinque, 6 sei, 7 sette, 8 otto, 9 nove, 10 dieci, 20 venti, 100 cento.",
+      "Falso amigo: «sei» es «eres/estás» (essere) y también «seis». El contexto decide."
+    ],
+    "examples": [
+      {"it": "Quanto costa?", "es": "¿Cuánto cuesta?"},
+      {"it": "Prima mangio, poi esco.", "es": "Primero como, luego salgo."},
+      {"it": "Io lavoro, invece lui dorme.", "es": "Yo trabajo, en cambio él duerme."},
+      {"it": "Il museo apre alle nove.", "es": "El museo abre a las nueve."},
+      {"it": "Costa venti euro.", "es": "Cuesta veinte euros."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d05.r1", "title": "Planes para la tarde", "kind": "guided",
+      "text": "Allora, cosa facciamo oggi? Prima andiamo al mercato, poi mangiamo insieme. Dopo pranzo Luca lavora, invece io leggo un libro. La sera guardiamo un film.",
+      "translation": "Entonces, ¿qué hacemos hoy? Primero vamos al mercado, luego comemos juntos. Después de comer Luca trabaja, en cambio yo leo un libro. Por la noche vemos una película.",
+      "glossary": [["allora", "entonces"], ["facciamo", "hacemos"], ["mercato", "mercado"], ["dopo pranzo", "después de comer"], ["invece", "en cambio"], ["guardiamo", "miramos"]],
+      "questions": [
+        ["¿Qué hacen primero?", ["Van al mercado", "Comen", "Ven una película", "Leen"], 0, "detail", "«Prima andiamo al mercato»."],
+        ["¿Qué hace Luca después de comer?", ["Trabaja", "Lee", "Duerme", "Cocina"], 0, "detail", "«Dopo pranzo Luca lavora»."],
+        ["¿Qué marca «invece»?", ["Un contraste entre Luca y quien habla", "Una consecuencia", "El orden de las cosas", "Una pregunta"], 0, "inference", "Invece = en cambio: Luca trabaja y quien habla lee."]
+      ]
+    },
+    {
+      "id": "d05.r2", "title": "En la librería", "kind": "guided",
+      "text": "«Quanto costa questo libro?» chiede Anna. «Costa dieci euro, ma questo costa venti», risponde il commesso. «Allora prendo il primo. Quale preferisci tu?» «Io prendo i due libri, perché sono belli.»",
+      "translation": "«¿Cuánto cuesta este libro?» pregunta Anna. «Cuesta diez euros, pero este cuesta veinte», responde el dependiente. «Entonces cojo el primero. ¿Cuál prefieres tú?» «Yo cojo los dos libros, porque son bonitos.»",
+      "glossary": [["chiede", "pregunta"], ["commesso", "dependiente"], ["risponde", "responde"], ["prendo", "cojo, me quedo con"], ["preferisci", "prefieres"]],
+      "questions": [
+        ["¿Cuánto cuesta el primer libro?", ["Diez euros", "Veinte euros", "Cien euros", "Cinco euros"], 0, "detail", "«Costa dieci euro»."],
+        ["¿Qué hace Anna al final?", ["Se queda con el primero", "No compra nada", "Compra los dos", "Pregunta por otro libro"], 0, "inference", "«Allora prendo il primo»."],
+        ["¿Por qué la otra persona compra los dos?", ["Porque son bonitos", "Porque son baratos", "Porque tiene prisa", "Porque son un regalo"], 0, "detail", "«perché sono belli»."]
+      ]
+    },
+    {
+      "id": "d05.u1", "title": "El museo cerrado", "kind": "unseen",
+      "text": "Il museo apre alle nove, ma oggi è chiuso. Quindi andiamo al parco.",
+      "translation": "El museo abre a las nueve, pero hoy está cerrado. Por eso vamos al parque.",
+      "glossary": [["apre", "abre"], ["chiuso", "cerrado"], ["quindi", "por eso"]],
+      "questions": [
+        ["¿Por qué van al parque?", ["El museo está cerrado", "Hace buen tiempo", "Tienen hambre", "Es tarde"], 0, "detail", "«oggi è chiuso. Quindi andiamo al parco»."],
+        ["¿A qué hora abre normalmente el museo?", ["A las nueve", "A las diez", "A las ocho", "A las doce"], 0, "detail", "«apre alle nove»."],
+        ["¿Qué indica «ma»?", ["Un contraste con lo esperado", "Una suma", "Una pregunta", "Una hora"], 0, "inference", "Normalmente abre, pero hoy no."],
+        ["¿Qué se deduce de los planes iniciales?", ["Pensaban ir al museo", "Pensaban ir al cine", "No tenían planes", "Pensaban viajar"], 0, "inference", "Cambian de plan porque el museo está cerrado."],
+        ["¿De qué trata el texto?", ["De un cambio de plan", "De una receta", "De un viaje largo", "De una compra"], 0, "global", "Cambian el plan por el museo cerrado."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d05.t1", "title": "La biblioteca", "kind": "retry",
+    "text": "La biblioteca apre alle dieci, ma oggi chiude presto. Prima Marta cerca un libro, poi scrive un messaggio a Paolo. Allora Paolo risponde: «Ci vediamo domani!»",
+    "translation": "La biblioteca abre a las diez, pero hoy cierra pronto. Primero Marta busca un libro, luego escribe un mensaje a Paolo. Entonces Paolo responde: «¡Nos vemos mañana!»",
+    "glossary": [["chiude", "cierra"], ["cerca", "busca"], ["risponde", "responde"], ["ci vediamo", "nos vemos"]],
+    "questions": [
+      ["¿A qué hora abre la biblioteca?", ["A las diez", "A las nueve", "A las doce", "A las ocho"], 0, "detail", "«apre alle dieci»."],
+      ["¿Qué hace Marta primero?", ["Busca un libro", "Escribe un mensaje", "Llama a Paolo", "Sale"], 0, "detail", "«Prima Marta cerca un libro»."],
+      ["¿Qué hace Marta después?", ["Escribe un mensaje a Paolo", "Compra el libro", "Cierra la biblioteca", "Duerme"], 0, "detail", "«poi scrive un messaggio»."],
+      ["¿Qué se deduce al final?", ["Se verán mañana", "Se ven ahora", "No se verán", "Viajan juntos"], 0, "inference", "«Ci vediamo domani»."],
+      ["¿De qué trata el texto?", ["De una visita a la biblioteca y un mensaje", "De una cena", "De un viaje", "De un partido"], 0, "global", "Marta en la biblioteca y su mensaje."]
+    ]
+  },
+  "oral": [
+    {"it": "Quanto costa questo libro?", "es": "¿Cuánto cuesta este libro?"},
+    {"it": "Prima mangio, poi esco.", "es": "Primero como, luego salgo."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «quanto»?", "options": ["cuánto", "cuándo", "cuál", "quién"], "answer": 0, "explanation": "Quanto = cuánto; quando = cuándo. Cuidado: se parecen.", "tags": ["preguntas"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["chi", "quién"], ["come", "cómo"], ["quale", "cuál"], ["cosa", "qué"]], "explanation": "Palabras interrogativas.", "tags": ["preguntas"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «invece»?", "options": ["en cambio", "por eso", "también", "todavía"], "answer": 0, "explanation": "Invece introduce un contraste.", "tags": ["conectores"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano el número 10", "answer": "dieci", "explanation": "10 = dieci.", "tags": ["números"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «cerrado»", "answer": "chiuso", "explanation": "Chiuso = cerrado; aperto = abierto.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Prima mangio, poi esco». ¿Qué ocurre primero?", "options": ["Comer", "Salir", "Leer", "Dormir"], "answer": 0, "explanation": "Prima = antes (primero).", "tags": ["conectores"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa: «Primero como, luego salgo»", "text": "Prima mangio, ___ esco.", "answer": "poi", "explanation": "Poi = luego.", "tags": ["conectores"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa: «Estoy cansado, pero voy»", "text": "Sono stanco, ___ vado.", "answer": "però", "variants": ["ma"], "explanation": "Però y ma expresan contraste; però lleva acento.", "tags": ["conectores"]},
+    {"block": "grammar", "type": "mcq", "prompt": "¿Cuál es el número 20?", "options": ["venti", "dieci", "cento", "cinque"], "answer": 0, "explanation": "20 = venti.", "tags": ["números"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Quanto costa?", "Quando costa?", "Quale costa?"], "answer": 0, "explanation": "Para preguntar el precio: quanto costa.", "tags": ["preguntas"]},
+    {"block": "grammar", "type": "translate", "prompt": "Escribe en italiano: «entonces»", "answer": "allora", "explanation": "Allora = entonces.", "tags": ["conectores"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «El museo está cerrado hoy»", "tokens": ["chiuso", "Il", "è", "oggi", "museo"], "answer": "Il museo è chiuso oggi", "explanation": "Il museo è chiuso oggi.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «¿Cuánto cuesta?»", "answer": "Quanto costa", "explanation": "Quanto costa?", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Mentre cucino, ascolto musica» significa…", "options": ["Mientras cocino, escucho música", "Después de cocinar, escucho música", "Cocino y duermo", "Cocino porque escucho música"], "answer": 0, "explanation": "Mentre = mientras (a la vez).", "tags": ["conectores"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Il museo apre alle nove.", "answer": "Il museo apre alle nove", "explanation": "Il museo apre alle nove.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Prima mangio, poi esco.", "answer": "Prima mangio, poi esco", "explanation": "Prima mangio, poi esco.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «dopo»?", "options": ["después de", "antes de", "mientras", "siempre"], "answer": 0, "explanation": "Dopo = después de; prima = antes.", "tags": ["conectores"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano el número 5", "answer": "cinque", "explanation": "5 = cinque.", "tags": ["números"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["due", "dos"], ["tre", "tres"], ["venti", "veinte"], ["cento", "cien"]], "explanation": "Números.", "tags": ["números"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "___ è lui?", "answer": "Chi", "explanation": "Chi = quién.", "tags": ["preguntas"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Io lavoro, lui invece dorme» expresa…", "options": ["contraste", "causa", "orden", "tiempo futuro"], "answer": 0, "explanation": "Invece = en cambio.", "tags": ["conectores"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «mientras»", "answer": "mentre", "explanation": "Mentre = mientras.", "tags": ["conectores"]}
+  ]
+}

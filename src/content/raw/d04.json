@@ -1,0 +1,125 @@
+{
+  "id": "d04", "day": 4,
+  "title": "Presente regular y pronombres",
+  "objective": "Reconocer quién hace la acción en verbos regulares en presente (-are, -ere, -ire) y los pronombres sujeto.",
+  "prerequisites": ["d03"], "minutes": 90,
+  "words": [
+    ["parlare", "hablar", "Marco parla con un amico.", "Marco habla con un amigo."],
+    ["mangiare", "comer", "Noi mangiamo a casa.", "Nosotros comemos en casa."],
+    ["abitare", "vivir (residir)", "Loro abitano in centro.", "Ellos viven en el centro."],
+    ["ascoltare", "escuchar", "Lei ascolta la musica.", "Ella escucha la música."],
+    ["cucinare", "cocinar", "La sera cucino la pasta.", "Por la noche cocino la pasta."],
+    ["leggere", "leer", "Leggo un giornale.", "Leo un periódico."],
+    ["scrivere", "escribir", "Scrivi un messaggio?", "¿Escribes un mensaje?"],
+    ["aprire", "abrir", "Il negozio apre alle nove.", "La tienda abre a las nueve."],
+    ["dormire", "dormir", "Il bambino dorme.", "El niño duerme."],
+    ["capire", "entender", "Non capisco la parola.", "No entiendo la palabra."],
+    ["ogni", "cada", "Ogni giorno lavoro.", "Cada día trabajo."],
+    ["mattina", "mañana (parte del día)", "La mattina leggo.", "Por la mañana leo.", "la", "f"],
+    ["sera", "tarde-noche", "La sera cucino.", "Por la noche cocino.", "la", "f"],
+    ["musica", "música", "La musica è bella.", "La música es bonita.", "la", "f"],
+    ["cena", "cena", "La cena è pronta.", "La cena está lista.", "la", "f"],
+    ["giorno", "día", "Che bel giorno!", "¡Qué buen día!", "il", "m"],
+    ["lui", "él", "Lui lavora qui.", "Él trabaja aquí."],
+    ["lei", "ella", "Lei abita a Roma.", "Ella vive en Roma."],
+    ["noi", "nosotros", "Noi parliamo italiano.", "Nosotros hablamos italiano."],
+    ["loro", "ellos / ellas", "Loro mangiano insieme.", "Ellos comen juntos."]
+  ],
+  "explanation": {
+    "title": "Presente regular: -o, -i, -a, -iamo, -ate/ete/ite, -ano/ono",
+    "body": [
+      "Los verbos italianos regulares cambian la terminación según quién actúa. Con -are (parlare): parlo, parli, parla, parliamo, parlate, parlano.",
+      "Con -ere (leggere): leggo, leggi, legge, leggiamo, leggete, leggono. Con -ire (dormire): dormo, dormi, dorme, dormiamo, dormite, dormono.",
+      "El pronombre sujeto (io, tu, lui/lei, noi, voi, loro) casi siempre se omite: la terminación ya dice quién es. «Parla» = habla (él o ella).",
+      "Para leer: la terminación -iamo indica «nosotros»; -ano / -ono indica «ellos». Esto te permite saber quién hace qué aunque no veas el pronombre.",
+      "Atención: capire y finire suelen llevar -isc- en io/tu/lui/loro (capisco, capisci, capisce, capiscono). Por ahora basta con reconocerlo."
+    ],
+    "examples": [
+      {"it": "Io parlo, tu parli, lei parla", "es": "yo hablo, tú hablas, ella habla"},
+      {"it": "Noi mangiamo, loro mangiano", "es": "nosotros comemos, ellos comen"},
+      {"it": "Leggo un libro.", "es": "Leo un libro."},
+      {"it": "Non capisco.", "es": "No entiendo."},
+      {"it": "La sera cucina e ascolta musica.", "es": "Por la noche cocina y escucha música."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d04.r1", "title": "Un día de Sara", "kind": "guided",
+      "text": "Sara abita a Bologna. La mattina legge il giornale e beve un caffè. Poi apre il negozio con sua madre. Alle otto Sara torna a casa e cucina la cena.",
+      "translation": "Sara vive en Bolonia. Por la mañana lee el periódico y toma un café. Luego abre la tienda con su madre. A las ocho Sara vuelve a casa y cocina la cena.",
+      "glossary": [["beve", "bebe"], ["poi", "luego"], ["apre", "abre"], ["sua madre", "su madre"], ["torna", "vuelve"]],
+      "questions": [
+        ["¿Qué hace Sara por la mañana?", ["Lee el periódico y toma un café", "Cocina la cena", "Duerme", "Escucha música"], 0, "detail", "«La mattina legge il giornale e beve un caffè»."],
+        ["¿Con quién abre la tienda?", ["Con su madre", "Con un amigo", "Con su hermana", "Sola"], 0, "detail", "«con sua madre»."],
+        ["¿Qué hace al volver a casa?", ["Cocina la cena", "Abre la tienda", "Lee un libro", "Sale con amigos"], 0, "detail", "«torna a casa e cucina la cena»."]
+      ]
+    },
+    {
+      "id": "d04.r2", "title": "Cena en casa de Luca", "kind": "guided",
+      "text": "Luca e Anna cenano insieme. Noi cuciniamo la pasta e loro portano il vino. Anna parla molto, ma Luca ascolta. Tutti mangiano e ridono.",
+      "translation": "Luca y Anna cenan juntos. Nosotros cocinamos la pasta y ellos traen el vino. Anna habla mucho, pero Luca escucha. Todos comen y ríen.",
+      "glossary": [["cenano", "cenan"], ["portano", "traen"], ["vino", "vino"], ["ridono", "ríen"], ["tutti", "todos"]],
+      "questions": [
+        ["¿Quién cocina la pasta?", ["Nosotros (el que habla y su grupo)", "Luca y Anna", "Nadie", "El restaurante"], 0, "inference", "«Noi cuciniamo»: la terminación -iamo indica «nosotros»."],
+        ["¿Quién trae el vino?", ["Luca y Anna", "El narrador", "Los vecinos", "Nadie"], 0, "inference", "«loro portano il vino»; «loro» se refiere a Luca y Anna."],
+        ["¿Quién escucha?", ["Luca", "Anna", "Los dos", "Ninguno"], 0, "detail", "«Anna parla molto, ma Luca ascolta»."]
+      ]
+    },
+    {
+      "id": "d04.u1", "title": "Sara trabaja en una tienda", "kind": "unseen",
+      "text": "Ogni giorno Sara lavora in un negozio. La sera cucina e ascolta musica.",
+      "translation": "Cada día Sara trabaja en una tienda. Por la noche cocina y escucha música.",
+      "glossary": [["ogni", "cada"], ["sera", "tarde/noche"], ["ascolta", "escucha"]],
+      "questions": [
+        ["¿Qué hace por la noche?", ["Cocina y escucha música", "Trabaja en la tienda", "Duerme", "Lee un libro"], 0, "detail", "«La sera cucina e ascolta musica»."],
+        ["¿Con qué frecuencia trabaja?", ["Cada día", "Solo los sábados", "Nunca", "Una vez a la semana"], 0, "detail", "«Ogni giorno»."],
+        ["¿Dónde trabaja?", ["En una tienda", "En una oficina", "En casa", "En una escuela"], 0, "detail", "«in un negozio»."],
+        ["¿Qué se deduce de su rutina?", ["Trabaja de día y por la noche está en casa", "Trabaja de noche", "No tiene rutina", "Viaja cada día"], 0, "inference", "Cocina y escucha música por la noche, probablemente en casa."],
+        ["¿De qué trata el texto?", ["De la rutina diaria de Sara", "De un viaje", "De una receta", "De una noticia"], 0, "global", "Describe qué hace Sara cada día."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d04.t1", "title": "Marco y su rutina", "kind": "retry",
+    "text": "Marco si sveglia presto. Beve un caffè e legge un libro. Poi lavora in un ufficio. La sera dorme presto perché è molto stanco.",
+    "translation": "Marco se despierta temprano. Toma un café y lee un libro. Luego trabaja en una oficina. Por la noche duerme temprano porque está muy cansado.",
+    "glossary": [["si sveglia", "se despierta"], ["presto", "temprano"]],
+    "questions": [
+      ["¿Qué lee Marco?", ["Un libro", "Un periódico", "Un mensaje", "Un menú"], 0, "detail", "«legge un libro»."],
+      ["¿Dónde trabaja?", ["En una oficina", "En una tienda", "En casa", "En una escuela"], 0, "detail", "«in un ufficio»."],
+      ["¿Por qué duerme temprano?", ["Porque está muy cansado", "Porque está enfermo", "Porque no tiene trabajo", "Porque tiene prisa"], 0, "detail", "«perché è molto stanco»."],
+      ["¿Qué se deduce del día de Marco?", ["Es un día de trabajo intenso", "Es un día de vacaciones", "Marco está enfermo", "Marco viaja"], 0, "inference", "Se despierta temprano, trabaja y acaba muy cansado."],
+      ["¿De qué trata el texto?", ["De la rutina de Marco", "De un viaje", "De comida", "De una fiesta"], 0, "global", "Cuenta el día de Marco."]
+    ]
+  },
+  "oral": [
+    {"it": "La sera cucina e ascolta musica.", "es": "Por la noche cocina y escucha música."},
+    {"it": "Noi parliamo italiano ogni giorno.", "es": "Hablamos italiano cada día."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «ogni»?", "options": ["cada", "nunca", "todos juntos", "otra vez"], "answer": 0, "explanation": "Ogni giorno = cada día. Ogni va siempre con singular.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["leggere", "leer"], ["scrivere", "escribir"], ["dormire", "dormir"], ["capire", "entender"]], "explanation": "Verbos frecuentes en -ere e -ire.", "tags": ["verbos"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «cocinar»", "answer": "cucinare", "explanation": "Cucinare = cocinar (la cena = la cena).", "tags": ["verbos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «sera»?", "options": ["tarde-noche", "mañana (parte del día)", "semana", "cena"], "answer": 0, "explanation": "La sera = la tarde/noche. La mattina = la mañana.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «mangiare»", "answer": "comer", "explanation": "Mangiare = comer.", "tags": ["verbos"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga parlare: io ___", "answer": "parlo", "explanation": "-are: io parlo.", "tags": ["presente"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga mangiare: noi ___", "answer": "mangiamo", "explanation": "-iamo = nosotros.", "tags": ["presente"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga leggere: loro ___", "answer": "leggono", "explanation": "-ere: loro leggono.", "tags": ["presente"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con dormire", "text": "Il bambino ___ presto.", "answer": "dorme", "explanation": "Lui/lei dorme.", "tags": ["presente"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Cuciniamo la pasta»: ¿quién cocina?", "options": ["Nosotros", "Ellos", "Tú", "Él"], "answer": 0, "explanation": "-iamo = nosotros.", "tags": ["presente"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Loro mangiano insieme", "Loro mangia insieme", "Loro mangiamo insieme"], "answer": 0, "explanation": "Loro pide -ano en los verbos en -are: mangiano.", "tags": ["presente"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «Cada día leo un periódico»", "tokens": ["Ogni", "leggo", "un", "giorno", "giornale"], "answer": "Ogni giorno leggo un giornale", "explanation": "Ogni giorno leggo un giornale.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Ella escucha música»", "answer": "Lei ascolta musica", "variants": ["Ascolta musica", "Lei ascolta la musica", "Ascolta la musica"], "explanation": "Ascolta musica; el pronombre «lei» es opcional.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Non capisco» significa…", "options": ["No entiendo", "No como", "No cocino", "No hablo"], "answer": 0, "explanation": "Capire = entender; capisco = entiendo.", "tags": ["lectura"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "La sera cucina e ascolta musica.", "answer": "La sera cucina e ascolta musica", "explanation": "La sera cucina e ascolta musica.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Noi mangiamo a casa.", "answer": "Noi mangiamo a casa", "explanation": "Noi mangiamo a casa = nosotros comemos en casa.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "conjugate", "prompt": "Conjuga abitare: tu ___", "answer": "abiti", "explanation": "-are: tu abiti.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "conjugate", "prompt": "Conjuga scrivere: lui ___", "answer": "scrive", "explanation": "-ere: lui scrive.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Parliamo» indica…", "options": ["nosotros", "ellos", "yo", "tú"], "answer": 0, "explanation": "-iamo = nosotros.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con aprire", "text": "Il negozio ___ alle nove.", "answer": "apre", "explanation": "Lui/lei apre.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["lui", "él"], ["lei", "ella"], ["noi", "nosotros"], ["loro", "ellos"]], "explanation": "Pronombres sujeto.", "tags": ["pronombres"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «cada»", "answer": "ogni", "explanation": "Ogni = cada.", "tags": ["tiempo"]}
+  ]
+}

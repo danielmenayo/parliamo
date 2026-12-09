@@ -1,0 +1,126 @@
+{
+  "id": "d03", "day": 3,
+  "title": "Essere, avere y negación",
+  "objective": "Distinguir ser/estar (essere), tener (avere) y la negación con «non» al leer frases sencillas.",
+  "prerequisites": ["d02"], "minutes": 90,
+  "words": [
+    ["tempo", "tiempo", "Non ho tempo.", "No tengo tiempo.", "il", "m"],
+    ["fame", "hambre", "Ho fame.", "Tengo hambre.", "la", "f"],
+    ["sete", "sed", "Ho sete.", "Tengo sed.", "la", "f"],
+    ["sonno", "sueño", "Ho sonno.", "Tengo sueño.", "il", "m"],
+    ["fretta", "prisa", "Ho fretta.", "Tengo prisa.", "la", "f"],
+    ["bisogno", "necesidad", "Ho bisogno di aiuto.", "Necesito ayuda.", "il", "m"],
+    ["paura", "miedo", "Ho paura.", "Tengo miedo.", "la", "f"],
+    ["caldo", "calor", "Oggi ho caldo.", "Hoy tengo calor."],
+    ["freddo", "frío", "Ho freddo.", "Tengo frío."],
+    ["pronto", "listo", "Siamo pronti.", "Estamos listos."],
+    ["stanco", "cansado", "Sono stanco.", "Estoy cansado."],
+    ["felice", "feliz", "Sono felice.", "Soy feliz."],
+    ["malato", "enfermo", "Marco è malato.", "Marco está enfermo."],
+    ["insieme", "juntos", "Siamo insieme.", "Estamos juntos."],
+    ["solo", "solo", "Oggi sono solo.", "Hoy estoy solo."],
+    ["molto", "mucho", "Ho molto lavoro.", "Tengo mucho trabajo."],
+    ["poco", "poco", "Ho poco tempo.", "Tengo poco tiempo."],
+    ["troppo", "demasiado", "C'è troppo rumore.", "Hay demasiado ruido."],
+    ["ma", "pero", "Sono stanco, ma felice.", "Estoy cansado, pero feliz."],
+    ["quindi", "por tanto / así que", "Ho fame, quindi mangio.", "Tengo hambre, así que como."]
+  ],
+  "explanation": {
+    "title": "Essere, avere y la negación",
+    "body": [
+      "Essere (ser/estar): sono, sei, è, siamo, siete, sono. Una misma forma cubre ser y estar: «Sono stanco» (estoy cansado), «Sono italiano» (soy italiano).",
+      "Avere (tener): ho, hai, ha, abbiamo, avete, hanno. Atención a la h: es muda y distingue «ho» de «o», «ha» de «a», «hanno» de «anno».",
+      "Para sensaciones el italiano usa avere, igual que el español: ho fame (tengo hambre), ho sete (tengo sed), ho freddo (tengo frío).",
+      "La negación es «non» y va delante del verbo: non ho tempo, non sono pronto.",
+      "Acentos que cambian el significado: è (es/está) frente a e (y). «Marta è a casa e Paolo è al lavoro»."
+    ],
+    "examples": [
+      {"it": "Io sono / tu sei / lui è", "es": "yo soy-estoy / tú eres-estás / él es-está"},
+      {"it": "Io ho / tu hai / lei ha", "es": "yo tengo / tú tienes / ella tiene"},
+      {"it": "Noi abbiamo / voi avete / loro hanno", "es": "nosotros tenemos / vosotros tenéis / ellos tienen"},
+      {"it": "Non ho tempo.", "es": "No tengo tiempo."},
+      {"it": "Ho fame, ma non ho sete.", "es": "Tengo hambre, pero no tengo sed."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d03.r1", "title": "Hoy estoy cansado", "kind": "guided",
+      "text": "Oggi sono stanco e ho poco tempo. Non ho fame, ma ho sete. I miei amici sono in centro. Hanno un tavolo libero e quindi vado da loro.",
+      "translation": "Hoy estoy cansado y tengo poco tiempo. No tengo hambre, pero tengo sed. Mis amigos están en el centro. Tienen una mesa libre y por eso voy con ellos.",
+      "glossary": [["i miei amici", "mis amigos"], ["libero", "libre"], ["vado da loro", "voy con ellos"], ["quindi", "por eso"]],
+      "questions": [
+        ["¿Tiene hambre?", ["No", "Sí", "Mucha", "Solo un poco"], 0, "detail", "«Non ho fame»."],
+        ["¿Qué tiene?", ["Sed", "Frío", "Sueño", "Prisa"], 0, "detail", "«ho sete»."],
+        ["¿Dónde están sus amigos?", ["En el centro", "En casa", "En el trabajo", "En la escuela"], 0, "detail", "«sono in centro»."]
+      ]
+    },
+    {
+      "id": "d03.r2", "title": "Una noche tranquila", "kind": "guided",
+      "text": "Sara è a casa e ha sonno. Suo fratello ha fame, ma non ha niente in frigo. Quindi ordinano una pizza. Sono felici perché hanno una serata tranquilla.",
+      "translation": "Sara está en casa y tiene sueño. Su hermano tiene hambre, pero no tiene nada en la nevera. Así que piden una pizza. Están felices porque tienen una tarde-noche tranquila.",
+      "glossary": [["fratello", "hermano"], ["frigo", "nevera"], ["ordinano", "piden"], ["serata", "tarde-noche"]],
+      "questions": [
+        ["¿Quién tiene sueño?", ["Sara", "Su hermano", "Los dos", "Nadie"], 0, "detail", "«Sara è a casa e ha sonno»."],
+        ["¿Por qué piden una pizza?", ["Porque no hay nada en la nevera", "Porque es una fiesta", "Porque Sara no tiene sueño", "Porque tienen prisa"], 0, "inference", "El hermano tiene hambre y no hay nada en el frigo."],
+        ["¿Cómo están al final?", ["Felices", "Cansados", "Enfadados", "Enfermos"], 0, "detail", "«Sono felici»."]
+      ]
+    },
+    {
+      "id": "d03.u1", "title": "Marta y Paolo", "kind": "unseen",
+      "text": "Marta e Paolo sono a casa. Marta ha freddo, ma Paolo ha caldo. Non hanno fretta. Oggi sono felici perché hanno tempo per stare insieme.",
+      "translation": "Marta y Paolo están en casa. Marta tiene frío, pero Paolo tiene calor. No tienen prisa. Hoy son felices porque tienen tiempo para estar juntos.",
+      "glossary": [["stare insieme", "estar juntos"]],
+      "questions": [
+        ["¿Quién tiene frío?", ["Marta", "Paolo", "Los dos", "Ninguno"], 0, "detail", "«Marta ha freddo»."],
+        ["¿Tienen prisa?", ["No", "Sí", "Mucha", "Solo Paolo"], 0, "detail", "«Non hanno fretta»."],
+        ["¿Por qué están felices?", ["Tienen tiempo para estar juntos", "Han comprado una casa", "Paolo tiene calor", "Tienen mucho trabajo"], 0, "detail", "«hanno tempo per stare insieme»."],
+        ["¿Qué se deduce de la situación?", ["Están tranquilos y sin obligaciones inmediatas", "Están a punto de salir corriendo", "Están enfermos", "Están en el trabajo"], 0, "inference", "No tienen prisa y tienen tiempo libre."],
+        ["¿De qué trata el texto?", ["De una pareja en casa un día tranquilo", "De un viaje en tren", "De la compra de un coche", "De una clase"], 0, "global", "Se describe un día tranquilo en casa."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d03.t1", "title": "Luca y Giulia", "kind": "retry",
+    "text": "Luca è stanco e ha sonno. Giulia ha sete, ma non ha fame. Non hanno tempo: hanno molto lavoro oggi. Quindi non sono insieme.",
+    "translation": "Luca está cansado y tiene sueño. Giulia tiene sed, pero no tiene hambre. No tienen tiempo: tienen mucho trabajo hoy. Así que no están juntos.",
+    "glossary": [["molto lavoro", "mucho trabajo"]],
+    "questions": [
+      ["¿Quién tiene sed?", ["Giulia", "Luca", "Los dos", "Ninguno"], 0, "detail", "«Giulia ha sete»."],
+      ["¿Qué tiene Luca?", ["Sueño", "Hambre", "Frío", "Miedo"], 0, "detail", "«ha sonno»."],
+      ["¿Por qué no tienen tiempo?", ["Tienen mucho trabajo", "Están enfermos", "Están de vacaciones", "Tienen hambre"], 0, "detail", "«hanno molto lavoro oggi»."],
+      ["¿Qué se deduce al final?", ["Hoy no se ven", "Cenan juntos", "Van a casa de un amigo", "Viajan juntos"], 0, "inference", "«Quindi non sono insieme»."],
+      ["¿De qué trata el texto?", ["De dos personas ocupadas hoy", "De un viaje", "De una fiesta", "De la escuela"], 0, "global", "Luca y Giulia no tienen tiempo."]
+    ]
+  },
+  "oral": [
+    {"it": "Oggi sono stanco e ho poco tempo.", "es": "Hoy estoy cansado y tengo poco tiempo."},
+    {"it": "Non ho fame, ma ho sete.", "es": "No tengo hambre, pero tengo sed."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «sete»?", "options": ["sed", "sueño", "hambre", "prisa"], "answer": 0, "explanation": "Ho sete = tengo sed.", "tags": ["sensaciones"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["caldo", "calor"], ["freddo", "frío"], ["fame", "hambre"], ["paura", "miedo"]], "explanation": "Sensaciones con avere: ho caldo, ho freddo, ho fame, ho paura.", "tags": ["sensaciones"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «quindi»?", "options": ["por tanto / así que", "pero", "también", "todavía"], "answer": 0, "explanation": "Quindi introduce una consecuencia; ma introduce un contraste.", "tags": ["conectores"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «cansado» (masculino)", "answer": "stanco", "explanation": "Stanco (m) / stanca (f).", "tags": ["adjetivos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «troppo»?", "options": ["demasiado", "poco", "mucho", "todo"], "answer": 0, "explanation": "Troppo = demasiado; molto = mucho; poco = poco.", "tags": ["cantidad"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con avere", "text": "Io ___ fame.", "answer": "ho", "explanation": "Io ho = yo tengo.", "tags": ["avere"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con essere", "text": "Loro ___ stanchi.", "answer": "sono", "explanation": "Loro sono = ellos están.", "tags": ["essere"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con avere", "text": "Noi ___ tempo.", "answer": "abbiamo", "explanation": "Noi abbiamo = nosotros tenemos.", "tags": ["avere"]},
+    {"block": "grammar", "type": "translate", "prompt": "Niega la frase: «Ho sete»", "answer": "Non ho sete", "explanation": "«Non» va delante del verbo: non ho sete.", "tags": ["negación"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga avere: tu ___", "answer": "hai", "explanation": "Tu hai = tú tienes.", "tags": ["avere"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga essere: lei ___ (es / está). Cuidado con el acento", "answer": "è", "explanation": "Lei è. Con acento = verbo; «e» sin acento significa «y».", "tags": ["essere", "ortografía"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Io ho fame", "Io sono fame", "Io ho essere fame"], "answer": 0, "explanation": "Para el hambre se usa avere: ho fame.", "tags": ["avere"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al español: «Siamo pronti»", "answer": "estamos listos", "variants": ["estamos preparados", "somos listos"], "explanation": "Siamo pronti = estamos listos.", "tags": ["lectura"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «No tengo hambre, pero tengo sed»", "tokens": ["ma", "Non", "ho", "fame", "sete", "ho"], "answer": "Non ho fame ma ho sete", "explanation": "Non ho fame, ma ho sete.", "tags": ["orden"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Marta ___ stanca». ¿Qué forma falta?", "options": ["è", "ha", "sono", "hai"], "answer": 0, "explanation": "Marta è stanca: estar cansada, con essere.", "tags": ["essere"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Non ho fame, ma ho sete.", "answer": "Non ho fame, ma ho sete", "explanation": "Non ho fame, ma ho sete.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Oggi sono stanco e ho poco tempo.", "answer": "Oggi sono stanco e ho poco tempo", "explanation": "Oggi sono stanco e ho poco tempo.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con avere", "text": "Voi ___ fretta.", "answer": "avete", "explanation": "Voi avete = vosotros tenéis.", "tags": ["avere"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con essere", "text": "Noi ___ a casa.", "answer": "siamo", "explanation": "Noi siamo = nosotros estamos.", "tags": ["essere"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Niega: «Sono pronto»", "answer": "Non sono pronto", "explanation": "Non delante del verbo.", "tags": ["negación"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «Ho freddo»?", "options": ["Tengo frío", "Estoy frío", "Tengo calor", "Tengo miedo"], "answer": 0, "explanation": "Ho freddo = tengo frío.", "tags": ["avere"]},
+    {"block": "reinforce", "type": "conjugate", "prompt": "Conjuga avere: loro ___", "answer": "hanno", "explanation": "Loro hanno = ellos tienen. La h es muda.", "tags": ["avere"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["molto", "mucho"], ["ma", "pero"], ["troppo", "demasiado"], ["insieme", "juntos"]], "explanation": "Cantidad y compañía.", "tags": ["cantidad"]}
+  ]
+}

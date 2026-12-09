@@ -1,0 +1,127 @@
+{
+  "id": "d02", "day": 2,
+  "title": "Artículos, género y plurales",
+  "objective": "Reconocer el género y el número de los sustantivos a través del artículo y de la terminación.",
+  "prerequisites": ["d01"], "minutes": 90,
+  "words": [
+    ["libro", "libro", "Il libro è sul tavolo.", "El libro está sobre la mesa.", "il", "m"],
+    ["studente", "estudiante", "Lo studente è in classe.", "El estudiante está en clase.", "lo", "m"],
+    ["scuola", "escuela", "La scuola è chiusa oggi.", "La escuela está cerrada hoy.", "la", "f"],
+    ["strada", "calle", "La strada è lunga.", "La calle es larga.", "la", "f"],
+    ["negozio", "tienda", "Il negozio apre alle nove.", "La tienda abre a las nueve.", "il", "m"],
+    ["piazza", "plaza", "La piazza è grande.", "La plaza es grande.", "la", "f"],
+    ["macchina", "coche", "La macchina è qui.", "El coche está aquí.", "la", "f"],
+    ["treno", "tren", "Il treno è in ritardo.", "El tren llega con retraso.", "il", "m"],
+    ["biglietto", "billete", "Ho un biglietto per Roma.", "Tengo un billete para Roma.", "il", "m"],
+    ["chiave", "llave", "La chiave è sul tavolo.", "La llave está sobre la mesa.", "la", "f"],
+    ["porta", "puerta", "La porta è aperta.", "La puerta está abierta.", "la", "f"],
+    ["stanza", "habitación", "La stanza è piccola.", "La habitación es pequeña.", "la", "f"],
+    ["tavolo", "mesa", "Il tavolo è libero.", "La mesa está libre.", "il", "m"],
+    ["sedia", "silla", "La sedia è vicino alla porta.", "La silla está cerca de la puerta.", "la", "f"],
+    ["giornale", "periódico", "Il giornale è nuovo.", "El periódico es nuevo.", "il", "m"],
+    ["ragazzo", "chico", "Il ragazzo legge un libro.", "El chico lee un libro.", "il", "m"],
+    ["ragazza", "chica", "La ragazza è a scuola.", "La chica está en la escuela.", "la", "f"],
+    ["uomo", "hombre", "L'uomo è alla stazione.", "El hombre está en la estación.", "l'", "m"],
+    ["donna", "mujer", "La donna ha una macchina.", "La mujer tiene un coche.", "la", "f"],
+    ["fiore", "flor", "Un fiore è sul tavolo.", "Hay una flor sobre la mesa.", "il", "m"]
+  ],
+  "explanation": {
+    "title": "Artículos y plurales: il, lo, la, l'",
+    "body": [
+      "Artículos determinados singulares: il libro (m), lo studente (m, ante s+consonante, z, gn…), la casa (f), l'amico / l'amica (ante vocal).",
+      "Plurales: il → i (i libri); lo → gli (gli studenti); la → le (le case); l'amico → gli amici; l'amica → le amiche.",
+      "Artículos indeterminados: un libro, uno studente, una casa, un'amica. El apóstrofo de «un'amica» no se usa en «un amico» (masculino).",
+      "Terminaciones de plural frecuentes: -o → -i, -a → -e, -e → -i. Existen excepciones; úsalas como pistas.",
+      "Para leer: fíjate en el artículo, te dice género y número aunque no conozcas la palabra."
+    ],
+    "examples": [
+      {"it": "il libro → i libri", "es": "el libro → los libros"},
+      {"it": "lo studente → gli studenti", "es": "el estudiante → los estudiantes"},
+      {"it": "la casa → le case", "es": "la casa → las casas"},
+      {"it": "l'amico → gli amici", "es": "el amigo → los amigos"},
+      {"it": "l'amica → le amiche", "es": "la amiga → las amigas"},
+      {"it": "un'amica", "es": "una amiga"}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d02.r1", "title": "En la plaza", "kind": "guided",
+      "text": "Nella piazza ci sono due negozi e una scuola. Le strade sono tranquille. Un ragazzo legge un giornale vicino alla porta.",
+      "translation": "En la plaza hay dos tiendas y una escuela. Las calles son tranquilas. Un chico lee un periódico cerca de la puerta.",
+      "glossary": [["nella", "en la"], ["ci sono", "hay"], ["vicino alla", "cerca de la"], ["legge", "lee"], ["tranquille", "tranquilas"]],
+      "questions": [
+        ["¿Cuántas tiendas hay en la plaza?", ["Dos", "Una", "Tres", "Ninguna"], 0, "detail", "«due negozi»."],
+        ["¿Cómo son las calles?", ["Tranquilas", "Ruidosas", "Largas", "Peligrosas"], 0, "detail", "«Le strade sono tranquille»."],
+        ["¿Qué lee el chico?", ["Un periódico", "Un libro", "Un mensaje", "Un menú"], 0, "detail", "«legge un giornale»."]
+      ]
+    },
+    {
+      "id": "d02.r2", "title": "Una tarde en la estación", "kind": "guided",
+      "text": "Alla stazione c'è un uomo con una valigia. Le donne aspettano il treno e i ragazzi comprano i biglietti. Il treno non è ancora qui.",
+      "translation": "En la estación hay un hombre con una maleta. Las mujeres esperan el tren y los chicos compran los billetes. El tren todavía no está aquí.",
+      "glossary": [["stazione", "estación"], ["valigia", "maleta"], ["aspettano", "esperan"], ["comprano", "compran"]],
+      "questions": [
+        ["¿Quién tiene una maleta?", ["Un hombre", "Una mujer", "Un chico", "Un estudiante"], 0, "detail", "«un uomo con una valigia»."],
+        ["¿Qué compran los chicos?", ["Los billetes", "Un periódico", "Flores", "Maletas"], 0, "detail", "«comprano i biglietti»."],
+        ["¿Cómo se sabe que el tren aún no ha llegado?", ["El texto dice que todavía no está aquí", "Porque hay muchas mujeres", "Porque los chicos compran billetes", "Porque hay una maleta"], 0, "inference", "«Il treno non è ancora qui»."]
+      ]
+    },
+    {
+      "id": "d02.u1", "title": "La habitación", "kind": "unseen",
+      "text": "La stanza ha due sedie e un tavolo. Sul tavolo ci sono tre libri e una chiave. Le finestre sono aperte.",
+      "translation": "La habitación tiene dos sillas y una mesa. Sobre la mesa hay tres libros y una llave. Las ventanas están abiertas.",
+      "glossary": [["sul", "sobre el"], ["finestre", "ventanas"], ["aperte", "abiertas"]],
+      "questions": [
+        ["¿Cuántas sillas hay?", ["Dos", "Tres", "Una", "Cuatro"], 0, "detail", "«due sedie»."],
+        ["¿Qué hay sobre la mesa?", ["Tres libros y una llave", "Dos libros y una llave", "Tres llaves", "Una silla y un libro"], 0, "detail", "«tre libri e una chiave»."],
+        ["¿Cómo están las ventanas?", ["Abiertas", "Cerradas", "Rotas", "Nuevas"], 0, "detail", "«aperte»: abiertas."],
+        ["¿Qué se puede deducir?", ["Puede entrar aire en la habitación", "Nadie puede entrar", "Hace mucho frío dentro", "La habitación está vacía"], 0, "inference", "Con las ventanas abiertas, entra aire."],
+        ["¿De qué trata el texto?", ["De la descripción de una habitación", "De un viaje en tren", "De una persona que trabaja", "De una compra"], 0, "global", "Se describe lo que hay en una habitación."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d02.t1", "title": "En la tienda", "kind": "retry",
+    "text": "Nel negozio ci sono tre ragazze e un uomo. Sul tavolo ci sono due giornali e un fiore. La porta è chiusa.",
+    "translation": "En la tienda hay tres chicas y un hombre. Sobre la mesa hay dos periódicos y una flor. La puerta está cerrada.",
+    "glossary": [["chiusa", "cerrada"]],
+    "questions": [
+      ["¿Cuántas chicas hay?", ["Tres", "Dos", "Una", "Cuatro"], 0, "detail", "«tre ragazze»."],
+      ["¿Qué hay sobre la mesa?", ["Dos periódicos y una flor", "Tres periódicos", "Una flor y una llave", "Dos libros"], 0, "detail", "«due giornali e un fiore»."],
+      ["¿Cómo está la puerta?", ["Cerrada", "Abierta", "Rota", "Nueva"], 0, "detail", "«chiusa»."],
+      ["¿Cuántos hombres hay?", ["Uno", "Dos", "Ninguno", "Tres"], 0, "detail", "«un uomo»."],
+      ["¿Dónde ocurre la escena?", ["En una tienda", "En una escuela", "En la calle", "En una estación"], 0, "global", "«Nel negozio»."]
+    ]
+  },
+  "oral": [
+    {"it": "Nella piazza ci sono due negozi.", "es": "En la plaza hay dos tiendas."},
+    {"it": "Un ragazzo legge un giornale.", "es": "Un chico lee un periódico."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «chiave»?", "options": ["llave", "puerta", "silla", "billete"], "answer": 0, "explanation": "La chiave = la llave.", "tags": ["objetos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «giornale»?", "options": ["periódico", "jornada", "calle", "tienda"], "answer": 0, "explanation": "Il giornale = el periódico. No es «jornal».", "tags": ["objetos"]},
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["scuola", "escuela"], ["strada", "calle"], ["negozio", "tienda"], ["piazza", "plaza"]], "explanation": "Lugares de la ciudad.", "tags": ["lugares"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «puerta»", "answer": "porta", "explanation": "La porta = la puerta.", "tags": ["objetos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «ragazzo»?", "options": ["chico", "hombre", "estudiante", "amigo"], "answer": 0, "explanation": "Il ragazzo = el chico; l'uomo = el hombre.", "tags": ["personas"]},
+    {"block": "grammar", "type": "translate", "prompt": "Pon en plural: «il libro»", "answer": "i libri", "explanation": "il → i; -o → -i: i libri.", "tags": ["plurales"]},
+    {"block": "grammar", "type": "translate", "prompt": "Pon en plural: «la strada»", "answer": "le strade", "explanation": "la → le; -a → -e: le strade.", "tags": ["plurales"]},
+    {"block": "grammar", "type": "translate", "prompt": "Pon en plural: «lo studente»", "answer": "gli studenti", "explanation": "lo → gli; -e → -i: gli studenti.", "tags": ["plurales"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con el artículo indeterminado", "text": "___ amica", "answer": "un'", "variants": ["un'amica"], "explanation": "Con sustantivos femeninos que empiezan por vocal se usa un'. Con masculino: un amico (sin apóstrofo).", "tags": ["artículos"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Elige el artículo de «treno»", "options": ["il", "lo", "la", "l'"], "answer": 0, "explanation": "Il treno: masculino, empieza por consonante normal.", "tags": ["artículos"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["un amico", "un'amico", "una amico"], "answer": 0, "explanation": "«Un amico»: masculino, sin apóstrofo. Un'amica sí lleva apóstrofo (femenino).", "tags": ["artículos"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Plural de «l'amica»", "options": ["le amiche", "gli amici", "le amice", "i amiche"], "answer": 0, "explanation": "l'amica → le amiche (-ca → -che para conservar el sonido).", "tags": ["plurales"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «En la plaza hay dos tiendas»", "tokens": ["due", "Nella", "ci", "piazza", "negozi", "sono"], "answer": "Nella piazza ci sono due negozi", "explanation": "Nella piazza ci sono due negozi: «ci sono» = hay (plural).", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce: «Dos tiendas y una escuela»", "answer": "due negozi e una scuola", "explanation": "due negozi e una scuola.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "¿Qué quiere decir «Le strade sono tranquille»?", "options": ["Las calles son tranquilas", "La calle es tranquila", "Las calles están cerradas", "Las tiendas son tranquilas"], "answer": 0, "explanation": "Le + plural femenino: las calles.", "tags": ["lectura"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Le strade sono tranquille.", "answer": "Le strade sono tranquille", "explanation": "Le strade sono tranquille = las calles son tranquilas.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Un ragazzo legge un giornale.", "answer": "Un ragazzo legge un giornale", "explanation": "Un ragazzo legge un giornale = un chico lee un periódico.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "translate", "prompt": "Pon en plural: «la casa»", "answer": "le case", "explanation": "la casa → le case.", "tags": ["plurales"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Pon en plural: «l'amico»", "answer": "gli amici", "explanation": "l'amico → gli amici.", "tags": ["plurales"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "Elige el artículo: ___ ragazza", "options": ["la", "il", "lo", "gli"], "answer": 0, "explanation": "Ragazza es femenino: la ragazza.", "tags": ["artículos"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con el artículo indeterminado", "text": "___ studente", "answer": "uno", "explanation": "Uno studente: masculino ante s + consonante.", "tags": ["artículos"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["sedia", "silla"], ["tavolo", "mesa"], ["stanza", "habitación"], ["fiore", "flor"]], "explanation": "Objetos de la habitación.", "tags": ["objetos"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "Plural de «il fiore»", "options": ["i fiori", "le fiore", "i fiore", "gli fiori"], "answer": 0, "explanation": "-e → -i: i fiori.", "tags": ["plurales"]}
+  ]
+}
