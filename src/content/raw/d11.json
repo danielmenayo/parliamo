@@ -1,0 +1,122 @@
+{
+  "id": "d11", "day": 11,
+  "title": "Verbos modales",
+  "objective": "Entender y usar dovere, potere y volere con un infinitivo en invitaciones, permisos y obligaciones.",
+  "prerequisites": ["d10"], "minutes": 90,
+  "words": [
+    ["dovere", "deber / tener que", "Devo studiare.", "Tengo que estudiar."],
+    ["potere", "poder", "Posso venire domani.", "Puedo venir mañana."],
+    ["volere", "querer", "Voglio un caffè.", "Quiero un café."],
+    ["sapere", "saber", "So cucinare.", "Sé cocinar."],
+    ["venire", "venir", "Vieni con noi?", "¿Vienes con nosotros?"],
+    ["aiutare", "ayudar", "Posso aiutarti?", "¿Puedo ayudarte?"],
+    ["aspettare", "esperar", "Devo aspettare un amico.", "Tengo que esperar a un amigo."],
+    ["rispondere", "responder", "Devo rispondere a un messaggio.", "Tengo que responder a un mensaje."],
+    ["occupato", "ocupado", "Sono occupato oggi.", "Estoy ocupado hoy."],
+    ["libero", "libre", "Sei libero domani?", "¿Estás libre mañana?"],
+    ["pronto", "listo", "Sono pronto.", "Estoy listo."],
+    ["stanco", "cansado", "Oggi sono stanco.", "Hoy estoy cansado."],
+    ["presto", "temprano / pronto", "Mi alzo presto.", "Me levanto temprano."],
+    ["tardi", "tarde", "È tardi, devo andare.", "Es tarde, tengo que irme."],
+    ["insieme", "juntos", "Mangiamo insieme.", "Comemos juntos."],
+    ["peccato", "qué pena / lástima", "Che peccato!", "¡Qué pena!"],
+    ["purtroppo", "por desgracia", "Purtroppo non posso.", "Por desgracia no puedo."],
+    ["certo", "claro / seguro", "Certo, vengo.", "Claro, voy."]
+  ],
+  "explanation": {
+    "title": "Verbos modales: dovere, potere y volere + infinitivo",
+    "body": [
+      "1) Tres verbos muy frecuentes: dovere (deber), potere (poder), volere (querer). Se conjugan y el segundo verbo queda en infinitivo: «Devo studiare», «Posso venire», «Voglio mangiare».",
+      "2) Dovere: devo, devi, deve, dobbiamo, dovete, devono. Potere: posso, puoi, può, possiamo, potete, possono. Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+      "3) Las preguntas de invitación y permiso usan potere y volere: «Vuoi venire con me?» (¿quieres venir conmigo?), «Posso uscire?» (¿puedo salir?).",
+      "4) «Purtroppo non posso» (por desgracia no puedo) es una excusa muy habitual; «Certo!» es «¡claro!».",
+      "5) Al leer: localiza el modal (devo / posso / voglio) y el infinitivo que le sigue: ahí está lo que la persona quiere, puede o tiene que hacer."
+    ],
+    "examples": [
+      {"it": "Devo finire il lavoro.", "es": "Tengo que terminar el trabajo."},
+      {"it": "Puoi venire con me?", "es": "¿Puedes venir conmigo?"},
+      {"it": "Vogliamo mangiare insieme.", "es": "Queremos comer juntos."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d11.r1", "title": "Una invitación", "kind": "guided",
+      "text": "Sabato Luca vuole andare al cinema. Chiede a Sara: «Puoi venire con me?». Sara risponde: «Purtroppo non posso, devo studiare. Ma domenica sono libera». Luca dice: «Va bene, andiamo domenica!»",
+      "translation": "El sábado Luca quiere ir al cine. Le pregunta a Sara: «¿Puedes venir conmigo?». Sara responde: «Por desgracia no puedo, tengo que estudiar. Pero el domingo estoy libre». Luca dice: «Vale, ¡vamos el domingo!»",
+      "glossary": [["puoi venire", "puedes venir"], ["purtroppo", "por desgracia"], ["devo studiare", "tengo que estudiar"], ["libera", "libre"]],
+      "questions": [
+        ["¿Qué quiere hacer Luca?", ["Ir al cine", "Estudiar", "Viajar", "Cocinar"], 0, "detail", "«vuole andare al cinema»."],
+        ["¿Por qué Sara no puede el sábado?", ["Tiene que estudiar", "Está enferma", "Trabaja", "Viaja"], 0, "detail", "«devo studiare»."],
+        ["¿Cuándo van al final?", ["El domingo", "El sábado", "El lunes", "Nunca"], 0, "detail", "«andiamo domenica»."]
+      ]
+    },
+    {
+      "id": "d11.r2", "title": "En la oficina", "kind": "guided",
+      "text": "Il capo dice a Marta: «Puoi aiutare Giorgio con il progetto?». Marta è occupata, ma può aiutarlo dopo le quattro. Giorgio può aspettare, perché la consegna è venerdì.",
+      "translation": "El jefe le dice a Marta: «¿Puedes ayudar a Giorgio con el proyecto?». Marta está ocupada, pero puede ayudarle después de las cuatro. Giorgio puede esperar, porque la entrega es el viernes.",
+      "glossary": [["capo", "jefe"], ["progetto", "proyecto"], ["aiutarlo", "ayudarle"], ["consegna", "entrega"], ["occupata", "ocupada"]],
+      "questions": [
+        ["¿Qué le pide el jefe a Marta?", ["Que ayude a Giorgio", "Que termine el proyecto sola", "Que llame a un cliente", "Que se vaya"], 0, "detail", "«Puoi aiutare Giorgio»."],
+        ["¿Cuándo puede ayudarle?", ["Después de las cuatro", "Ahora mismo", "El viernes", "Por la mañana"], 0, "detail", "«dopo le quattro»."],
+        ["¿Cuándo es la entrega?", ["El viernes", "Hoy", "El lunes", "El sábado"], 0, "detail", "«la consegna è venerdì»."]
+      ]
+    },
+    {
+      "id": "d11.u1", "title": "Una excursión al lago", "kind": "unseen",
+      "text": "Domani i colleghi vogliono fare una gita al lago. Paola non può venire, perché deve lavorare fino alle sei. Marco può guidare, ma non sa la strada. Allora Giulia, che conosce bene la zona, guida la macchina.",
+      "translation": "Mañana los compañeros quieren hacer una excursión al lago. Paola no puede venir, porque tiene que trabajar hasta las seis. Marco puede conducir, pero no sabe el camino. Entonces Giulia, que conoce bien la zona, conduce el coche.",
+      "glossary": [["gita", "excursión"], ["guidare", "conducir"], ["non sa la strada", "no sabe el camino"], ["conosce bene la zona", "conoce bien la zona"], ["macchina", "coche"]],
+      "questions": [
+        ["¿Qué quieren hacer los compañeros?", ["Una excursión al lago", "Una cena", "Un viaje en tren", "Una reunión"], 0, "detail", "«una gita al lago»."],
+        ["¿Por qué Paola no puede ir?", ["Trabaja hasta las seis", "Está enferma", "No quiere", "Está de viaje"], 0, "detail", "«deve lavorare fino alle sei»."],
+        ["¿Qué problema tiene Marco?", ["No sabe el camino", "No tiene coche", "Está cansado", "Trabaja"], 0, "detail", "«non sa la strada»."],
+        ["¿Quién conduce al final?", ["Giulia", "Marco", "Paola", "Un taxista"], 0, "detail", "«Giulia ... guida la macchina»."],
+        ["¿Por qué conduce Giulia?", ["Porque conoce bien la zona", "Porque tiene prisa", "Porque es la jefa", "Porque Marco está cansado"], 0, "inference", "«conosce bene la zona»."],
+        ["¿De qué trata el texto?", ["De organizar una excursión", "De una compra", "De una receta", "De un examen"], 0, "global", "Preparan una gita."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d11.t1", "title": "Una cena con amigos", "kind": "retry",
+    "text": "Stasera Elena vuole cenare con gli amici, ma Paolo è stanco e non può uscire. Può venire domani, quando è più libero. Elena risponde: «Va bene, ci vediamo domani!»",
+    "translation": "Esta noche Elena quiere cenar con los amigos, pero Paolo está cansado y no puede salir. Puede venir mañana, cuando esté más libre. Elena responde: «¡Vale, nos vemos mañana!»",
+    "glossary": [["stanco", "cansado"], ["più libero", "más libre"], ["ci vediamo", "nos vemos"]],
+    "questions": [
+      ["¿Qué quiere hacer Elena?", ["Cenar con los amigos", "Ir al cine", "Trabajar", "Estudiar"], 0, "detail", "«vuole cenare con gli amici»."],
+      ["¿Por qué Paolo no puede salir?", ["Está cansado", "Trabaja", "Está de viaje", "No quiere"], 0, "detail", "«è stanco»."],
+      ["¿Cuándo puede venir?", ["Mañana", "Esta noche", "El domingo", "Nunca"], 0, "detail", "«Può venire domani»."],
+      ["¿Qué se deduce?", ["Se verán mañana", "Elena está enfadada", "Cancelan la cena", "Paolo viaja"], 0, "inference", "«ci vediamo domani»."],
+      ["¿De qué trata el texto?", ["De una cena aplazada", "De una compra", "De un viaje", "De una receta"], 0, "global", "La cena pasa a mañana."]
+    ]
+  },
+  "oral": [
+    {"it": "Purtroppo non posso, devo lavorare.", "es": "Por desgracia no puedo, tengo que trabajar."},
+    {"it": "Vuoi venire con me?", "es": "¿Quieres venir conmigo?"}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["dovere", "deber"], ["potere", "poder"], ["volere", "querer"], ["sapere", "saber"]], "explanation": "Verbos modales.", "tags": ["modales"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «libero»?", "options": ["libre", "ocupado", "cansado", "listo"], "answer": 0, "explanation": "Libero = libre; occupato = ocupado.", "tags": ["adjetivos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «purtroppo»?", "options": ["por desgracia", "por suerte", "quizá", "enseguida"], "answer": 0, "explanation": "Purtroppo = por desgracia.", "tags": ["conectores"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «ocupado»", "answer": "occupato", "explanation": "Occupato = ocupado.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «aspettare»", "answer": "esperar", "explanation": "Aspettare = esperar.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con dovere", "text": "Io ___ studiare.", "answer": "devo", "explanation": "Io devo.", "tags": ["dovere"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con potere", "text": "Tu ___ venire con noi?", "answer": "puoi", "explanation": "Tu puoi.", "tags": ["potere"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga volere: noi ___", "answer": "vogliamo", "explanation": "Noi vogliamo.", "tags": ["volere"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Possiamo uscire» significa…", "options": ["Podemos salir", "Debemos salir", "Queremos salir", "Sabemos salir"], "answer": 0, "explanation": "Possiamo = podemos.", "tags": ["potere"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Devo finire il lavoro", "Devo finisco il lavoro", "Io dovo finire il lavoro"], "answer": 0, "explanation": "Modal conjugado + infinitivo.", "tags": ["dovere"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «No puedo venir mañana»", "tokens": ["Non", "posso", "venire", "domani"], "answer": "Non posso venire domani", "explanation": "Non posso venire domani.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Quiero ir al cine»", "answer": "Voglio andare al cinema", "explanation": "Voglio + infinitivo.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Vuoi venire con me?» significa…", "options": ["¿Quieres venir conmigo?", "¿Puedes venir conmigo?", "¿Debes venir conmigo?", "¿Vienes sin mí?"], "answer": 0, "explanation": "Vuoi = quieres.", "tags": ["lectura"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Purtroppo non posso, devo lavorare» expresa…", "options": ["Una excusa por obligación", "Una invitación", "Una pregunta", "Una alegría"], "answer": 0, "explanation": "No puede porque tiene que trabajar.", "tags": ["inferencia"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Devo finire il lavoro.", "answer": "Devo finire il lavoro", "explanation": "Devo finire il lavoro.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Puoi venire con me?", "answer": "Puoi venire con me", "explanation": "Puoi venire con me?", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «potere»?", "options": ["poder", "deber", "querer", "saber"], "answer": 0, "explanation": "Potere = poder.", "tags": ["modales"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «querer»", "answer": "volere", "explanation": "Volere = querer.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con potere", "text": "Lei ___ aiutare.", "answer": "può", "explanation": "Lei può.", "tags": ["potere"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa con dovere", "text": "Loro ___ lavorare.", "answer": "devono", "explanation": "Loro devono.", "tags": ["dovere"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["stanco", "cansado"], ["pronto", "listo"], ["presto", "temprano"], ["tardi", "tarde"]], "explanation": "Estados y tiempo.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Certo!» significa…", "options": ["¡Claro!", "¡Qué pena!", "¡Tarde!", "¡Cuidado!"], "answer": 0, "explanation": "Certo = claro.", "tags": ["expresiones"]}
+  ]
+}

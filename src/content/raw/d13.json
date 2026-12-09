@@ -1,0 +1,122 @@
+{
+  "id": "d13", "day": 13,
+  "title": "Pronombres de objeto: reconocimiento",
+  "objective": "Reconocer lo, la, li, le, mi, ti, ci, vi en textos y saber a qué o a quién se refieren.",
+  "prerequisites": ["d12"], "minutes": 90,
+  "words": [
+    ["lo / la", "lo / la (a él, a ella, a eso)", "Lo vedo.", "Lo veo."],
+    ["li / le", "los / las", "Le compro.", "Las compro."],
+    ["mi / ti", "me / te", "Ti chiamo.", "Te llamo."],
+    ["ci / vi", "nos / os", "Vi aspetto.", "Os espero."],
+    ["chiavi", "llaves", "Dove sono le chiavi?", "¿Dónde están las llaves?"],
+    ["biglietto", "billete / entrada", "Ho il biglietto.", "Tengo el billete."],
+    ["borsa", "bolso", "La borsa è nuova.", "El bolso es nuevo."],
+    ["telefono", "teléfono", "Il telefono suona.", "El teléfono suena."],
+    ["portare", "llevar / traer", "Ti porto un libro.", "Te llevo un libro."],
+    ["vedere", "ver", "Non vedo il telefono.", "No veo el teléfono."],
+    ["dare", "dar", "Ti do il mio numero.", "Te doy mi número."],
+    ["mandare", "enviar", "Ti mando un messaggio.", "Te envío un mensaje."],
+    ["regalare", "regalar", "Voglio regalare un libro.", "Quiero regalar un libro."],
+    ["prestare", "prestar", "Mi presti la penna?", "¿Me prestas el bolígrafo?"],
+    ["trovare", "encontrar", "Non trovo le chiavi.", "No encuentro las llaves."],
+    ["perdere", "perder", "Perdo sempre il telefono.", "Siempre pierdo el teléfono."],
+    ["dimenticare", "olvidar", "Non dimentico il biglietto.", "No olvido el billete."],
+    ["cercare", "buscar", "Cerco il mio telefono.", "Busco mi teléfono."]
+  ],
+  "explanation": {
+    "title": "Pronombres de objeto: lo, la, li, le, mi, ti, ci, vi",
+    "body": [
+      "1) Sustituyen a un nombre que ya se ha mencionado y van delante del verbo: «Vedo il libro» → «Lo vedo». «Compro le scarpe» → «Le compro».",
+      "2) Directos de tercera persona: lo (masc. sing.), la (fem. sing.), li (masc. plural), le (fem. plural). «Hai le chiavi? Sì, le ho sul tavolo» (le = las llaves).",
+      "3) De primera y segunda persona: mi (me), ti (te), ci (nos), vi (os). «Ti porto il biglietto» = te llevo el billete.",
+      "4) Con infinitivo, imperativo y «ecco» van pegados: «aiutarlo» (ayudarlo), «scrivimi» (escríbeme), «ecco la chiave → eccola».",
+      "5) Estrategia de lectura: cuando veas lo / la / li / le, busca atrás el nombre al que se refiere (mismo género y número). Ese enlace es la clave para entender la frase."
+    ],
+    "examples": [
+      {"it": "Hai le chiavi? Le ho sul tavolo.", "es": "¿Tienes las llaves? Las tengo sobre la mesa."},
+      {"it": "Ti porto anche il biglietto.", "es": "También te llevo el billete."},
+      {"it": "Il libro? Lo compro oggi.", "es": "¿El libro? Lo compro hoy."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d13.r1", "title": "Las llaves", "kind": "guided",
+      "text": "Marco chiede a Sara: «Hai visto le mie chiavi?». Sara risponde: «Sì, le ho sul tavolo. Ti porto anche il biglietto, così non lo dimentichi». Marco la ringrazia.",
+      "translation": "Marco le pregunta a Sara: «¿Has visto mis llaves?». Sara responde: «Sí, las tengo sobre la mesa. También te llevo el billete, así no lo olvidas». Marco le da las gracias.",
+      "glossary": [["le mie chiavi", "mis llaves"], ["le ho", "las tengo"], ["ti porto", "te llevo"], ["lo dimentichi", "lo olvidas"]],
+      "questions": [
+        ["¿Qué busca Marco?", ["Sus llaves", "Su teléfono", "Su bolso", "Su billete"], 0, "detail", "«le mie chiavi»."],
+        ["¿Dónde están?", ["Sobre la mesa", "En el bolso", "En el coche", "En la oficina"], 0, "detail", "«le ho sul tavolo»."],
+        ["¿Qué más le lleva Sara?", ["El billete", "El teléfono", "La comida", "Un libro"], 0, "detail", "«Ti porto anche il biglietto»."]
+      ]
+    },
+    {
+      "id": "d13.r2", "title": "Un regalo", "kind": "guided",
+      "text": "Per il compleanno di Giulia compro un libro. Lo incarto con un bel nastro e lo porto a casa sua. Lei lo apre subito e mi ringrazia.",
+      "translation": "Para el cumpleaños de Giulia compro un libro. Lo envuelvo con un lazo bonito y lo llevo a su casa. Ella lo abre enseguida y me da las gracias.",
+      "glossary": [["compleanno", "cumpleaños"], ["lo incarto", "lo envuelvo"], ["nastro", "lazo"], ["lo apre", "lo abre"]],
+      "questions": [
+        ["¿Qué compra para Giulia?", ["Un libro", "Una chaqueta", "Unos zapatos", "Un bolso"], 0, "detail", "«compro un libro»."],
+        ["¿Cómo lo envuelve?", ["Con un lazo bonito", "Con una bolsa", "No lo envuelve", "Con papel de periódico"], 0, "detail", "«con un bel nastro»."],
+        ["¿Qué hace Giulia?", ["Lo abre enseguida y da las gracias", "Lo guarda", "Lo devuelve", "No lo abre"], 0, "detail", "«lo apre subito e mi ringrazia»."]
+      ]
+    },
+    {
+      "id": "d13.u1", "title": "El teléfono perdido", "kind": "unseen",
+      "text": "Franco non trova il telefono. Lo cerca sul tavolo, nella borsa e in macchina, ma non lo vede. Chiama il numero con il telefono di Rita e lo sente suonare dentro un cassetto. Finalmente lo trova!",
+      "translation": "Franco no encuentra el teléfono. Lo busca sobre la mesa, en el bolso y en el coche, pero no lo ve. Llama al número con el teléfono de Rita y lo oye sonar dentro de un cajón. ¡Por fin lo encuentra!",
+      "glossary": [["cerca", "busca"], ["suonare", "sonar"], ["cassetto", "cajón"], ["finalmente", "por fin"]],
+      "questions": [
+        ["¿Qué busca Franco?", ["Su teléfono", "Sus llaves", "Su bolso", "Su billete"], 0, "detail", "«non trova il telefono»."],
+        ["¿Dónde lo busca?", ["En la mesa, en el bolso y en el coche", "Solo en la mesa", "En la oficina", "En el banco"], 0, "detail", "«sul tavolo, nella borsa e in macchina»."],
+        ["¿Con qué teléfono llama?", ["Con el de Rita", "Con el suyo", "Con uno público", "Con el del jefe"], 0, "detail", "«con il telefono di Rita»."],
+        ["¿Dónde estaba el teléfono?", ["Dentro de un cajón", "En el coche", "En el bolso", "Sobre la mesa"], 0, "detail", "«dentro un cassetto»."],
+        ["¿Cómo lo encuentra?", ["Porque suena al llamarlo", "Porque lo ve en la mesa", "Porque Rita se lo da", "Lo compra de nuevo"], 0, "inference", "«lo sente suonare»."],
+        ["¿De qué trata el texto?", ["De encontrar un teléfono perdido", "De una compra", "De una cena", "De un viaje"], 0, "global", "Franco busca y encuentra su teléfono."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d13.t1", "title": "Unos zapatos nuevos", "kind": "retry",
+    "text": "Anna compra un paio di scarpe nuove. Le prova nel negozio e le paga alla cassa. A casa le mette subito.",
+    "translation": "Anna compra un par de zapatos nuevos. Se los prueba en la tienda y los paga en la caja. En casa se los pone enseguida.",
+    "glossary": [["un paio di", "un par de"], ["le prova", "se los prueba"], ["le mette", "se los pone"]],
+    "questions": [
+      ["¿Qué compra Anna?", ["Unos zapatos nuevos", "Una chaqueta", "Un bolso", "Un libro"], 0, "detail", "«un paio di scarpe nuove»."],
+      ["¿Dónde los prueba?", ["En la tienda", "En casa", "En la calle", "En la oficina"], 0, "detail", "«nel negozio»."],
+      ["¿Dónde los paga?", ["En la caja", "En casa", "En el banco", "En el coche"], 0, "detail", "«alla cassa»."],
+      ["¿Qué hace en casa?", ["Se los pone enseguida", "Los guarda", "Los devuelve", "Los regala"], 0, "detail", "«le mette subito»."],
+      ["¿De qué trata el texto?", ["De la compra de unos zapatos", "De una cena", "De un viaje", "De un mensaje"], 0, "global", "Anna compra y estrena zapatos."]
+    ]
+  },
+  "oral": [
+    {"it": "Le chiavi? Le ho sul tavolo.", "es": "¿Las llaves? Las tengo sobre la mesa."},
+    {"it": "Ti porto il biglietto domani.", "es": "Te llevo el billete mañana."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["chiavi", "llaves"], ["biglietto", "billete"], ["borsa", "bolso"], ["telefono", "teléfono"]], "explanation": "Objetos cotidianos.", "tags": ["objetos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «dimenticare»?", "options": ["olvidar", "recordar", "encontrar", "perder"], "answer": 0, "explanation": "Dimenticare = olvidar.", "tags": ["verbos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «trovare»?", "options": ["encontrar", "buscar", "perder", "llevar"], "answer": 0, "explanation": "Trovare = encontrar; cercare = buscar.", "tags": ["verbos"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «regalar»", "answer": "regalare", "explanation": "Regalare = regalar.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «perdere»", "answer": "perder", "explanation": "Perdere = perder.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Lo vedo» significa…", "options": ["Lo veo", "Te veo", "Me ve", "Los veo"], "answer": 0, "explanation": "Lo = lo (masculino singular).", "tags": ["pronombres"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Le chiavi? ___ ho sul tavolo.", "answer": "Le", "explanation": "Le = las (llaves, femenino plural).", "tags": ["pronombres"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Il libro? ___ compro oggi.", "answer": "Lo", "explanation": "Lo = lo (libro, masculino singular).", "tags": ["pronombres"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga vedere: io ___", "answer": "vedo", "explanation": "Io vedo.", "tags": ["presente"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Ti chiamo domani", "Chiamo ti domani", "Ti io chiamo domani"], "answer": 0, "explanation": "El pronombre va antes del verbo conjugado.", "tags": ["pronombres"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «Las tengo sobre la mesa»", "tokens": ["Le", "ho", "sul", "tavolo"], "answer": "Le ho sul tavolo", "explanation": "Le ho sul tavolo.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Te llamo mañana»", "answer": "Ti chiamo domani", "explanation": "Ti chiamo domani.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "En «Hai visto le chiavi? Le ho sul tavolo», «le» se refiere a…", "options": ["las llaves", "la mesa", "tú", "el billete"], "answer": 0, "explanation": "Le = las, sustituye a «le chiavi».", "tags": ["referencia"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Le compro» (hablando de unas scarpe) significa…", "options": ["Las compro", "Le compro a ella", "Los compro", "Compro con ella"], "answer": 0, "explanation": "Le = las (femenino plural).", "tags": ["pronombres"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Ti porto il biglietto.", "answer": "Ti porto il biglietto", "explanation": "Ti porto il biglietto.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Lo trovo subito.", "answer": "Lo trovo subito", "explanation": "Lo trovo subito.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "«Ti porto un libro» significa…", "options": ["Te llevo un libro", "Me llevas un libro", "Lo llevo", "Te lees un libro"], "answer": 0, "explanation": "Ti = te.", "tags": ["pronombres"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «buscar»", "answer": "cercare", "explanation": "Cercare = buscar.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "La borsa? ___ vedo sul tavolo.", "answer": "La", "explanation": "La = la (borsa).", "tags": ["pronombres"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Io ___ mando un messaggio (te).", "answer": "ti", "explanation": "Ti mando = te envío.", "tags": ["pronombres"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["dare", "dar"], ["mandare", "enviar"], ["prestare", "prestar"], ["portare", "llevar"]], "explanation": "Verbos con pronombres.", "tags": ["verbos"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Aiutarlo» significa…", "options": ["Ayudarle / ayudarlo", "Ayudarte", "Ayudarnos", "Ayudaros"], "answer": 0, "explanation": "Aiutare + lo, pegado al infinitivo.", "tags": ["pronombres"]}
+  ]
+}

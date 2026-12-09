@@ -2,7 +2,7 @@
 
 Aprende a **leer italiano en 30 días** (interfaz en español). Sin vidas, publicidad ni pagos. Los datos se guardan en tu dispositivo (IndexedDB).
 
-> **Estado:** fase 1 (versión local) — días 1–7 completos con diagnóstico. Sincronización, cuentas y avisos push llegan en la fase 2 y **no están activos**. Ver `../PROGRESS.md`.
+> **Estado:** fases 1 y 2 — días 1–14 completos con diagnóstico (evaluaciones en los días 7 y 14); sincronización y avisos push disponibles al vincular un servidor propio (opcional). Ver `../PROGRESS.md`.
 
 ## Comandos
 Requiere Node 20+ (en este Mac hay uno portable en `../.tools/node`).

@@ -1,0 +1,122 @@
+{
+  "id": "d12", "day": 12,
+  "title": "Mensajes y planes",
+  "objective": "Leer mensajes breves, invitaciones y cambios de planes, y entender cuándo, dónde y qué se pide.",
+  "prerequisites": ["d11"], "minutes": 90,
+  "words": [
+    ["messaggio", "mensaje", "Ho un messaggio per te.", "Tengo un mensaje para ti."],
+    ["scrivere", "escribir", "Ti scrivo stasera.", "Te escribo esta noche."],
+    ["chiamare", "llamar", "Ti chiamo domani.", "Te llamo mañana."],
+    ["telefonata", "llamada", "Aspetto una telefonata.", "Espero una llamada."],
+    ["appuntamento", "cita", "Ho un appuntamento alle tre.", "Tengo una cita a las tres."],
+    ["invitare", "invitar", "Voglio invitare un amico.", "Quiero invitar a un amigo."],
+    ["festa", "fiesta", "La festa è sabato.", "La fiesta es el sábado."],
+    ["programma", "plan / programa", "Che programma hai?", "¿Qué plan tienes?"],
+    ["orario", "horario", "L'orario è alle nove.", "El horario es a las nueve."],
+    ["puntuale", "puntual", "Sono sempre puntuale.", "Siempre soy puntual."],
+    ["confermare", "confirmar", "Devo confermare l'appuntamento.", "Tengo que confirmar la cita."],
+    ["annullare", "anular", "Devo annullare la prenotazione.", "Tengo que anular la reserva."],
+    ["stasera", "esta noche", "Stasera vado al cinema.", "Esta noche voy al cine."],
+    ["weekend", "fin de semana", "Nel weekend riposo.", "El fin de semana descanso."],
+    ["fra poco", "dentro de poco", "Arrivo fra poco.", "Llego dentro de poco."],
+    ["ci vediamo", "nos vemos", "Ci vediamo domani!", "¡Nos vemos mañana!"],
+    ["ricordare", "recordar", "Ricordo il tuo numero.", "Recuerdo tu número."],
+    ["rimandare", "aplazar", "Possiamo rimandare?", "¿Podemos aplazar?"]
+  ],
+  "explanation": {
+    "title": "Leer mensajes y planes: presente con marcadores de tiempo",
+    "body": [
+      "1) Para planes cercanos el italiano usa el presente con un marcador de tiempo: «Domani vado a Roma» (mañana voy a Roma), «Stasera ceniamo fuori» (esta noche cenamos fuera).",
+      "2) Marcadores de tiempo: stasera, domani, dopodomani, nel weekend, fra poco (dentro de poco), fra dieci minuti (dentro de diez minutos).",
+      "3) En mensajes aparecen órdenes con el pronombre pegado al verbo: «Scrivimi» (escríbeme), «Chiamami» (llámame), «Aspettami» (espérame). Reconoce la raíz y el «mi» final (me).",
+      "4) Mensajes formales: «Buongiorno, signor Rossi…», «mi chiami» (llámeme), «Grazie e a presto». Mensajes informales: «Ciao», «Un abbraccio», «A dopo».",
+      "5) Al leer un mensaje, busca primero: quién escribe, qué pide y cuándo. Luego mira los detalles (hora, lugar)."
+    ],
+    "examples": [
+      {"it": "Domani vado a Roma.", "es": "Mañana voy a Roma."},
+      {"it": "Scrivimi quando arrivi.", "es": "Escríbeme cuando llegues."},
+      {"it": "Ci vediamo fra poco.", "es": "Nos vemos dentro de poco."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d12.r1", "title": "Una fiesta", "kind": "guided",
+      "text": "Ciao Marta, domani sera c'è una festa a casa di Luca. Vuoi venire? Comincia alle nove. Scrivimi se puoi venire, così lo dico a Luca. Un abbraccio, Sara",
+      "translation": "Hola Marta, mañana por la noche hay una fiesta en casa de Luca. ¿Quieres venir? Empieza a las nueve. Escríbeme si puedes venir, así se lo digo a Luca. Un abrazo, Sara",
+      "glossary": [["festa", "fiesta"], ["comincia", "empieza"], ["scrivimi", "escríbeme"], ["così", "así"], ["abbraccio", "abrazo"]],
+      "questions": [
+        ["¿Cuándo es la fiesta?", ["Mañana por la noche", "Esta noche", "El sábado por la mañana", "Hoy a mediodía"], 0, "detail", "«domani sera»."],
+        ["¿Dónde es la fiesta?", ["En casa de Luca", "En casa de Sara", "En un restaurante", "En el parque"], 0, "detail", "«a casa di Luca»."],
+        ["¿Qué le pide Sara a Marta?", ["Que le escriba si puede ir", "Que lleve comida", "Que llame a Luca", "Que llegue pronto"], 0, "detail", "«Scrivimi se puoi venire»."]
+      ]
+    },
+    {
+      "id": "d12.r2", "title": "Voy con retraso", "kind": "guided",
+      "text": "Ciao Paolo, il nostro appuntamento è alle tre, ma sono in ritardo. Puoi aspettarmi davanti al bar? Arrivo fra dieci minuti. Scusa! Giulia",
+      "translation": "Hola Paolo, nuestra cita es a las tres, pero voy con retraso. ¿Puedes esperarme delante del bar? Llego dentro de diez minutos. ¡Perdona! Giulia",
+      "glossary": [["appuntamento", "cita"], ["aspettarmi", "esperarme"], ["fra dieci minuti", "dentro de diez minutos"], ["scusa", "perdona"]],
+      "questions": [
+        ["¿A qué hora era la cita?", ["A las tres", "A las dos", "A las cuatro", "A las diez"], 0, "detail", "«alle tre»."],
+        ["¿Dónde le pide que espere?", ["Delante del bar", "En la estación", "En casa", "En la oficina"], 0, "detail", "«davanti al bar»."],
+        ["¿Cuándo llegará Giulia?", ["Dentro de diez minutos", "Dentro de una hora", "Mañana", "A las tres en punto"], 0, "detail", "«fra dieci minuti»."]
+      ]
+    },
+    {
+      "id": "d12.u1", "title": "Un cambio de cita", "kind": "unseen",
+      "text": "Buongiorno signor Rossi, purtroppo devo annullare l'appuntamento di domani, perché mia figlia è malata. Posso venire giovedì alle dieci? Se non è possibile, mi chiami pure al telefono. Grazie e a presto, Elisa Bianchi",
+      "translation": "Buenos días, señor Rossi, por desgracia tengo que anular la cita de mañana, porque mi hija está enferma. ¿Puedo ir el jueves a las diez? Si no es posible, llámeme sin problema por teléfono. Gracias y hasta pronto, Elisa Bianchi",
+      "glossary": [["annullare", "anular"], ["figlia", "hija"], ["malata", "enferma"], ["giovedì", "jueves"], ["mi chiami", "llámeme"]],
+      "questions": [
+        ["¿Qué quiere anular Elisa?", ["La cita de mañana", "Una reunión de hoy", "Un viaje", "Una cena"], 0, "detail", "«annullare l'appuntamento di domani»."],
+        ["¿Por qué?", ["Su hija está enferma", "Está de viaje", "Tiene mucho trabajo", "Perdió el tren"], 0, "detail", "«mia figlia è malata»."],
+        ["¿Qué nueva hora propone?", ["El jueves a las diez", "El miércoles a las diez", "El jueves a las nueve", "El viernes a las diez"], 0, "detail", "«giovedì alle dieci»."],
+        ["¿Qué ofrece si esa hora no es posible?", ["Que él la llame por teléfono", "Escribirle un correo", "Ir en persona", "Cancelar todo"], 0, "detail", "«mi chiami pure al telefono»."],
+        ["¿Qué tono tiene el mensaje?", ["Formal y educado", "Informal entre amigos", "Enfadado", "Humorístico"], 0, "inference", "Usa «signor Rossi», «mi chiami» y «a presto»."],
+        ["¿De qué trata el texto?", ["De cambiar una cita", "De una invitación a una fiesta", "De una compra", "De un viaje"], 0, "global", "Cambio de cita."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d12.t1", "title": "Un mensaje de Luca", "kind": "retry",
+    "text": "Ciao Anna, stasera non posso uscire, perché devo finire un lavoro. Ci vediamo nel weekend? Sabato sono libero tutto il giorno. Scrivimi! Luca",
+    "translation": "Hola Anna, esta noche no puedo salir, porque tengo que terminar un trabajo. ¿Nos vemos el fin de semana? El sábado estoy libre todo el día. ¡Escríbeme! Luca",
+    "glossary": [["nel weekend", "el fin de semana"], ["tutto il giorno", "todo el día"], ["scrivimi", "escríbeme"]],
+    "questions": [
+      ["¿Por qué Luca no puede salir esta noche?", ["Tiene que terminar un trabajo", "Está enfermo", "Está de viaje", "No quiere"], 0, "detail", "«devo finire un lavoro»."],
+      ["¿Cuándo propone verse?", ["El fin de semana", "Mañana", "Hoy", "El lunes"], 0, "detail", "«nel weekend»."],
+      ["¿Qué día está libre todo el día?", ["El sábado", "El domingo", "El viernes", "El lunes"], 0, "detail", "«Sabato sono libero tutto il giorno»."],
+      ["¿Qué espera Luca de Anna?", ["Una respuesta por mensaje", "Una llamada", "Una visita", "Un regalo"], 0, "inference", "«Scrivimi!»."],
+      ["¿De qué trata el texto?", ["De proponer un plan para otro día", "De una compra", "De una receta", "De un viaje"], 0, "global", "Aplaza el plan al fin de semana."]
+    ]
+  },
+  "oral": [
+    {"it": "Ci vediamo domani sera.", "es": "Nos vemos mañana por la noche."},
+    {"it": "Arrivo fra dieci minuti.", "es": "Llego dentro de diez minutos."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["messaggio", "mensaje"], ["festa", "fiesta"], ["orario", "horario"], ["appuntamento", "cita"]], "explanation": "Planes y mensajes.", "tags": ["planes"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «annullare»?", "options": ["anular", "confirmar", "aplazar", "invitar"], "answer": 0, "explanation": "Annullare = anular; confermare = confirmar.", "tags": ["verbos"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «puntuale»?", "options": ["puntual", "tarde", "ocupado", "libre"], "answer": 0, "explanation": "Puntuale = puntual.", "tags": ["adjetivos"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «invitar»", "answer": "invitare", "explanation": "Invitare = invitar.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «chiamare»", "answer": "llamar", "explanation": "Chiamare = llamar.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Domani ___ a Roma (io: andare).", "answer": "vado", "explanation": "Presente para un plan cercano.", "tags": ["presente"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Domani noi ___ a Roma (andare).", "answer": "andiamo", "explanation": "Noi andiamo.", "tags": ["presente"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga scrivere: io ___", "answer": "scrivo", "explanation": "Io scrivo.", "tags": ["presente"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Scrivimi» significa…", "options": ["Escríbeme", "Te escribo", "Escríbele", "Escribimos"], "answer": 0, "explanation": "Scrivi + mi = escríbeme.", "tags": ["pronombres"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Ci vediamo domani", "Ci vediamo sono domani", "Vediamo ci domani"], "answer": 0, "explanation": "«Ci vediamo» = nos vemos.", "tags": ["expresiones"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «Te escribo mañana por la noche»", "tokens": ["Ti", "scrivo", "domani", "sera"], "answer": "Ti scrivo domani sera", "explanation": "Ti scrivo domani sera.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Llego dentro de diez minutos»", "answer": "Arrivo fra dieci minuti", "variants": ["Arrivo tra dieci minuti"], "explanation": "Fra / tra = dentro de.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Aspettami davanti al cinema» significa…", "options": ["Espérame delante del cine", "Espera detrás del cine", "Te espero en el cine", "Llámame desde el cine"], "answer": 0, "explanation": "Aspetta + mi = espérame.", "tags": ["lectura"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Purtroppo devo annullare» significa…", "options": ["Por desgracia tengo que anular", "Por suerte puedo anular", "Quiero confirmar", "Voy a aplazar"], "answer": 0, "explanation": "Purtroppo = por desgracia.", "tags": ["lectura"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Ci vediamo domani.", "answer": "Ci vediamo domani", "explanation": "Ci vediamo domani.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Arrivo fra dieci minuti.", "answer": "Arrivo fra dieci minuti", "explanation": "Arrivo fra dieci minuti.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «stasera»?", "options": ["esta noche", "mañana", "ayer", "hoy a mediodía"], "answer": 0, "explanation": "Stasera = esta noche.", "tags": ["tiempo"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «fiesta»", "answer": "festa", "explanation": "La festa = la fiesta.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Io ti ___ domani (llamo).", "answer": "chiamo", "explanation": "Io chiamo.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Arrivo ___ poco.", "answer": "fra", "variants": ["tra"], "explanation": "Fra poco = dentro de poco.", "tags": ["tiempo"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["confermare", "confirmar"], ["rimandare", "aplazar"], ["ricordare", "recordar"], ["telefonata", "llamada"]], "explanation": "Verbos y nombres de planes.", "tags": ["planes"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Ciao» y «Un abbraccio» indican un mensaje…", "options": ["Informal", "Formal", "Legal", "Comercial"], "answer": 0, "explanation": "Entre amigos.", "tags": ["registro"]}
+  ]
+}

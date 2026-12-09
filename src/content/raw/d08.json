@@ -1,0 +1,122 @@
+{
+  "id": "d08", "day": 8,
+  "title": "Preposiciones y lugares",
+  "objective": "Entender dónde están las cosas y seguir indicaciones sencillas en textos cotidianos.",
+  "prerequisites": ["d07"], "minutes": 90,
+  "words": [
+    ["davanti", "delante", "La farmacia è davanti alla stazione.", "La farmacia está delante de la estación."],
+    ["dietro", "detrás", "Il parco è dietro la scuola.", "El parque está detrás de la escuela."],
+    ["accanto", "al lado", "Il bar è accanto alla banca.", "El bar está al lado del banco."],
+    ["sopra", "encima", "Il libro è sopra il tavolo.", "El libro está encima de la mesa."],
+    ["sotto", "debajo", "La borsa è sotto il tavolo.", "El bolso está debajo de la mesa."],
+    ["dentro", "dentro", "Le chiavi sono dentro la borsa.", "Las llaves están dentro del bolso."],
+    ["fuori", "fuera", "I bambini giocano fuori.", "Los niños juegan fuera."],
+    ["farmacia", "farmacia", "La farmacia chiude alle otto.", "La farmacia cierra a las ocho."],
+    ["stazione", "estación", "La stazione è lontano.", "La estación está lejos."],
+    ["supermercato", "supermercado", "Il supermercato è aperto.", "El supermercado está abierto."],
+    ["municipio", "ayuntamiento", "Il municipio è in piazza.", "El ayuntamiento está en la plaza."],
+    ["piazza", "plaza", "In piazza c'è un mercato.", "En la plaza hay un mercado."],
+    ["strada", "calle / carretera", "La strada è lunga.", "La calle es larga."],
+    ["angolo", "esquina", "Il bar è all'angolo.", "El bar está en la esquina."],
+    ["destra", "derecha", "Gira a destra.", "Gira a la derecha."],
+    ["sinistra", "izquierda", "La banca è a sinistra.", "El banco está a la izquierda."],
+    ["dritto", "recto", "Vai sempre dritto.", "Ve siempre recto."],
+    ["ufficio", "oficina", "L'ufficio è vicino.", "La oficina está cerca."]
+  ],
+  "explanation": {
+    "title": "Preposiciones de lugar: a, in, di, da, su y las contraídas",
+    "body": [
+      "1) a = «a / en» con ciudades y lugares puntuales (a Roma, a casa, a scuola). in = «en» con países, calles y lugares amplios (in Italia, in centro, in via Roma).",
+      "2) Las preposiciones se funden con el artículo: a + il = al, a + la = alla, di + il = del, su + il = sul, in + il = nel. «Vado al supermercato», «Il libro è sul tavolo».",
+      "3) Para ubicar: davanti a (delante de), dietro (detrás de), accanto a (al lado de), vicino a (cerca de), di fronte a (enfrente de).",
+      "4) Indicaciones: vai dritto (sigue recto), gira a destra / a sinistra (gira a la derecha / izquierda), all'angolo (en la esquina).",
+      "5) Al leer, subraya la preposición y fíjate en qué lugar y qué objeto une: «La farmacia è davanti alla stazione» = la farmacia es lo que se ubica, la estación es la referencia."
+    ],
+    "examples": [
+      {"it": "Vado al supermercato.", "es": "Voy al supermercado."},
+      {"it": "Il libro è sul tavolo.", "es": "El libro está sobre la mesa."},
+      {"it": "Il bar è accanto alla banca.", "es": "El bar está al lado del banco."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d08.r1", "title": "Una casa en el centro", "kind": "guided",
+      "text": "La mia casa è in centro, accanto alla piazza. Davanti a casa c'è una farmacia e dietro la farmacia c'è un piccolo parco. Il supermercato è lontano, ma l'ufficio è vicino.",
+      "translation": "Mi casa está en el centro, junto a la plaza. Delante de casa hay una farmacia y detrás de la farmacia hay un parque pequeño. El supermercado está lejos, pero la oficina está cerca.",
+      "glossary": [["accanto alla piazza", "junto a la plaza"], ["davanti a casa", "delante de casa"], ["dietro", "detrás de"], ["lontano", "lejos"]],
+      "questions": [
+        ["¿Dónde está la casa?", ["En el centro, junto a la plaza", "Lejos del centro", "Detrás del parque", "Dentro de la farmacia"], 0, "detail", "«in centro, accanto alla piazza»."],
+        ["¿Qué hay detrás de la farmacia?", ["Un parque pequeño", "El supermercado", "La oficina", "Una escuela"], 0, "detail", "«dietro la farmacia c'è un piccolo parco»."],
+        ["¿Qué está lejos?", ["El supermercado", "La oficina", "La farmacia", "La plaza"], 0, "detail", "«Il supermercato è lontano»."]
+      ]
+    },
+    {
+      "id": "d08.r2", "title": "Cómo llegar a la estación", "kind": "guided",
+      "text": "Per andare alla stazione vai dritto fino alla piazza. Poi gira a destra. La stazione è sulla sinistra, accanto a un bar.",
+      "translation": "Para ir a la estación ve recto hasta la plaza. Luego gira a la derecha. La estación está a la izquierda, junto a un bar.",
+      "glossary": [["dritto", "recto"], ["gira a destra", "gira a la derecha"], ["sulla sinistra", "a la izquierda"], ["accanto a", "junto a"]],
+      "questions": [
+        ["¿Hasta dónde hay que ir recto?", ["Hasta la plaza", "Hasta el bar", "Hasta la farmacia", "Hasta el parque"], 0, "detail", "«vai dritto fino alla piazza»."],
+        ["¿Hacia dónde se gira después?", ["A la derecha", "A la izquierda", "Se sigue recto", "Se da la vuelta"], 0, "detail", "«gira a destra»."],
+        ["¿Qué hay junto a la estación?", ["Un bar", "Una farmacia", "Un parque", "Un mercado"], 0, "detail", "«accanto a un bar»."]
+      ]
+    },
+    {
+      "id": "d08.u1", "title": "La biblioteca", "kind": "unseen",
+      "text": "La biblioteca è in via Roma, dietro il municipio. Oggi è aperta fino alle sei. Davanti all'ingresso c'è una piccola piazza con due panchine. Dentro c'è anche un bar, ma è chiuso la domenica.",
+      "translation": "La biblioteca está en la calle Roma, detrás del ayuntamiento. Hoy está abierta hasta las seis. Delante de la entrada hay una plaza pequeña con dos bancos. Dentro hay también un bar, pero está cerrado los domingos.",
+      "glossary": [["ingresso", "entrada"], ["panchine", "bancos (para sentarse)"], ["fino alle sei", "hasta las seis"]],
+      "questions": [
+        ["¿Dónde está la biblioteca?", ["Detrás del ayuntamiento", "Delante del ayuntamiento", "Junto a la estación", "En la plaza"], 0, "detail", "«dietro il municipio»."],
+        ["¿Hasta qué hora está abierta hoy?", ["Hasta las seis", "Hasta las ocho", "Hasta las doce", "Hasta las cinco"], 0, "detail", "«aperta fino alle sei»."],
+        ["¿Qué hay delante de la entrada?", ["Una plaza pequeña con dos bancos", "Un parque grande", "Un supermercado", "Un bar"], 0, "detail", "«una piccola piazza con due panchine»."],
+        ["¿Cuándo está cerrado el bar?", ["Los domingos", "Los sábados", "Todos los días", "Nunca"], 0, "detail", "«chiuso la domenica»."],
+        ["Si alguien quiere un café en la biblioteca un domingo, ¿qué pasa?", ["No podrá tomarlo allí", "Podrá tomarlo en la plaza", "La biblioteca estará cerrada", "Tomará un té"], 0, "inference", "El bar de dentro cierra los domingos."],
+        ["¿De qué trata el texto?", ["De dónde está una biblioteca y cuándo abre", "De una receta", "De un viaje en tren", "De una compra"], 0, "global", "Ubicación y horario."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d08.t1", "title": "La farmacia de Marta", "kind": "retry",
+    "text": "La farmacia di Marta è in via Verdi, accanto alla stazione. Oggi è aperta fino alle otto. Dietro la farmacia c'è un supermercato e davanti c'è una fermata dell'autobus.",
+    "translation": "La farmacia de Marta está en la calle Verdi, junto a la estación. Hoy está abierta hasta las ocho. Detrás de la farmacia hay un supermercado y delante hay una parada de autobús.",
+    "glossary": [["fermata dell'autobus", "parada de autobús"], ["fino alle otto", "hasta las ocho"]],
+    "questions": [
+      ["¿Dónde está la farmacia?", ["Junto a la estación", "Detrás del supermercado", "En la plaza", "Delante del ayuntamiento"], 0, "detail", "«accanto alla stazione»."],
+      ["¿Hasta qué hora está abierta?", ["Hasta las ocho", "Hasta las seis", "Hasta las nueve", "Hasta las doce"], 0, "detail", "«fino alle otto»."],
+      ["¿Qué hay detrás de la farmacia?", ["Un supermercado", "Una parada de autobús", "Un bar", "Un parque"], 0, "detail", "«dietro la farmacia c'è un supermercato»."],
+      ["¿Qué se deduce?", ["Es fácil llegar en autobús", "Está lejos de todo", "Está cerrada hoy", "No hay tiendas cerca"], 0, "inference", "Hay una parada de autobús delante."],
+      ["¿De qué trata el texto?", ["De la ubicación de una farmacia", "De una cena", "De un trabajo", "De unas vacaciones"], 0, "global", "Ubicación de la farmacia."]
+    ]
+  },
+  "oral": [
+    {"it": "La farmacia è davanti alla stazione.", "es": "La farmacia está delante de la estación."},
+    {"it": "Vai dritto e gira a destra.", "es": "Ve recto y gira a la derecha."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["davanti", "delante"], ["dietro", "detrás"], ["accanto", "al lado"], ["sopra", "encima"]], "explanation": "Palabras de ubicación.", "tags": ["lugar"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «sotto»?", "options": ["debajo", "encima", "dentro", "fuera"], "answer": 0, "explanation": "Sotto = debajo; sopra = encima.", "tags": ["lugar"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «sinistra»?", "options": ["izquierda", "derecha", "recto", "esquina"], "answer": 0, "explanation": "Sinistra = izquierda; destra = derecha.", "tags": ["lugar"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «ayuntamiento»", "answer": "municipio", "explanation": "Il municipio = el ayuntamiento.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «dritto»", "answer": "recto", "variants": ["todo recto", "derecho", "directo"], "explanation": "Vai dritto = sigue recto.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa (a + il)", "text": "Vado ___ supermercato.", "answer": "al", "explanation": "a + il = al.", "tags": ["preposiciones"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa (su + il)", "text": "Il libro è ___ tavolo.", "answer": "sul", "explanation": "su + il = sul.", "tags": ["preposiciones"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Elige: «Sono ___ casa»", "options": ["a", "in", "di", "da"], "answer": 0, "explanation": "«A casa» = en casa (preposición a).", "tags": ["preposiciones"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga andare: io ___", "answer": "vado", "explanation": "Andare es irregular: vado, vai, va.", "tags": ["presente"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Vado al supermercato", "Vado a il supermercato", "Vado in il supermercato"], "answer": 0, "explanation": "a + il se funde en al.", "tags": ["preposiciones"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «La farmacia está delante de la estación»", "tokens": ["La", "farmacia", "è", "davanti", "alla", "stazione"], "answer": "La farmacia è davanti alla stazione", "explanation": "La farmacia è davanti alla stazione.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «El supermercado está detrás del ayuntamiento»", "answer": "Il supermercato è dietro il municipio", "variants": ["Il supermercato è dietro al municipio"], "explanation": "Il supermercato è dietro il municipio.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Il bar è accanto alla stazione» significa…", "options": ["El bar está junto a la estación", "El bar está lejos de la estación", "El bar está dentro de la estación", "El bar está detrás de la estación"], "answer": 0, "explanation": "Accanto a = junto a.", "tags": ["lectura"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Gira a destra, poi vai dritto» indica…", "options": ["Gira a la derecha y luego sigue recto", "Gira a la izquierda y sigue recto", "Sigue recto y gira a la derecha", "Da la vuelta"], "answer": 0, "explanation": "Gira a destra = a la derecha; poi = luego.", "tags": ["indicaciones"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "La stazione è sulla sinistra.", "answer": "La stazione è sulla sinistra", "explanation": "La stazione è sulla sinistra.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Il bar è all'angolo.", "answer": "Il bar è all'angolo", "explanation": "Il bar è all'angolo.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «dietro»?", "options": ["detrás", "delante", "encima", "dentro"], "answer": 0, "explanation": "Dietro = detrás.", "tags": ["lugar"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «derecha»", "answer": "destra", "explanation": "A destra = a la derecha.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa (a + la)", "text": "Vado ___ stazione.", "answer": "alla", "explanation": "a + la = alla.", "tags": ["preposiciones"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa (in + la)", "text": "Il telefono è ___ borsa.", "answer": "nella", "explanation": "in + la = nella.", "tags": ["preposiciones"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["piazza", "plaza"], ["strada", "calle"], ["angolo", "esquina"], ["ufficio", "oficina"]], "explanation": "Lugares de la ciudad.", "tags": ["lugar"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Il parco è vicino alla scuola» significa…", "options": ["El parque está cerca de la escuela", "El parque está lejos de la escuela", "El parque está dentro de la escuela", "No hay parque"], "answer": 0, "explanation": "Vicino a = cerca de.", "tags": ["lugar"]}
+  ]
+}

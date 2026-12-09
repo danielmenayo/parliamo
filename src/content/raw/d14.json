@@ -1,0 +1,123 @@
+{
+  "id": "d14", "day": 14,
+  "title": "Evaluación y refuerzo",
+  "objective": "Consolidar la segunda semana (lugares, comida, compras, modales, mensajes y pronombres) y superar una evaluación con un texto nuevo.",
+  "prerequisites": ["d13"], "minutes": 90,
+  "words": [
+    ["biglietto", "billete", "Compro il biglietto.", "Compro el billete."],
+    ["binario", "andén / vía", "Il treno è al binario due.", "El tren está en el andén dos."],
+    ["fila", "cola", "C'è molta fila.", "Hay mucha cola."],
+    ["uscita", "salida", "L'uscita è a destra.", "La salida está a la derecha."],
+    ["ancora", "todavía / aún", "Non ho ancora mangiato.", "Todavía no he comido."],
+    ["tra", "dentro de / entre", "Parto tra un'ora.", "Salgo dentro de una hora."],
+    ["partire", "salir / partir", "Il treno parte alle nove.", "El tren sale a las nueve."],
+    ["arrivare", "llegar", "Arrivo domani.", "Llego mañana."],
+    ["correre", "correr", "Devo correre.", "Tengo que correr."],
+    ["passare", "pasar", "Passo dalla farmacia.", "Paso por la farmacia."],
+    ["chiudere", "cerrar", "Il negozio chiude alle sette.", "La tienda cierra a las siete."],
+    ["mercato", "mercado", "Il mercato è in piazza.", "El mercado está en la plaza."],
+    ["maglietta", "camiseta", "Voglio una maglietta blu.", "Quiero una camiseta azul."],
+    ["fratello", "hermano", "Mio fratello lavora.", "Mi hermano trabaja."],
+    ["dopo", "después", "Dopo cena guardo un film.", "Después de cenar veo una película."],
+    ["finalmente", "por fin", "Finalmente arrivo!", "¡Por fin llego!"],
+    ["macchinetta", "máquina expendedora", "La macchinetta è fuori.", "La máquina está fuera."],
+    ["colazione", "desayuno", "La colazione è alle otto.", "El desayuno es a las ocho."]
+  ],
+  "explanation": {
+    "title": "Estrategias de la semana 2 para leer con seguridad",
+    "body": [
+      "1) Ubica los lugares: davanti a, dietro, accanto a, a destra / a sinistra. Dibuja mentalmente el plano: te ayuda a responder preguntas de detalle.",
+      "2) En precios y descuentos busca cifras y «per cento»: calcula despacio. En menús busca los nombres de comidas y «senza / con».",
+      "3) Con modales (devo, posso, voglio) busca el infinitivo: ahí está la acción que la persona quiere, puede o debe hacer.",
+      "4) En mensajes busca quién escribe, qué pide y cuándo (domani, stasera, fra dieci minuti).",
+      "5) Si ves lo / la / li / le, busca atrás el nombre al que se refieren. Para las inferencias, combina dos datos del texto: la respuesta no está escrita literalmente.",
+      "Hoy repasas la semana con una evaluación final con texto nuevo y sin ayudas."
+    ],
+    "examples": [
+      {"it": "Il treno parte tra dieci minuti.", "es": "El tren sale dentro de diez minutos."},
+      {"it": "Non ho ancora il biglietto, quindi lo compro subito.", "es": "Todavía no tengo el billete, así que lo compro enseguida."},
+      {"it": "Devo correre, ma posso arrivare puntuale.", "es": "Tengo que correr, pero puedo llegar puntual."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d14.r1", "title": "Un sábado de mercado", "kind": "guided",
+      "text": "Sabato io e Marta vogliamo andare al mercato in piazza, ma devo prima passare in farmacia. Il mercato apre alle nove e chiude all'una. Possiamo andare insieme dopo colazione. Poi pranziamo al ristorante accanto al municipio.",
+      "translation": "El sábado Marta y yo queremos ir al mercado de la plaza, pero antes tengo que pasar por la farmacia. El mercado abre a las nueve y cierra a la una. Podemos ir juntos después del desayuno. Luego comemos en el restaurante que está junto al ayuntamiento.",
+      "glossary": [["passare in farmacia", "pasar por la farmacia"], ["chiude all'una", "cierra a la una"], ["dopo colazione", "después del desayuno"], ["pranziamo", "comemos (al mediodía)"]],
+      "questions": [
+        ["¿Adónde quieren ir el sábado?", ["Al mercado de la plaza", "Al cine", "A la estación", "A la oficina"], 0, "detail", "«andare al mercato in piazza»."],
+        ["¿Qué tiene que hacer antes el hablante?", ["Pasar por la farmacia", "Trabajar", "Comprar un billete", "Llamar a Marta"], 0, "detail", "«devo prima passare in farmacia»."],
+        ["¿Dónde comerán?", ["En un restaurante junto al ayuntamiento", "En casa", "En el mercado", "En la oficina"], 0, "detail", "«accanto al municipio»."]
+      ]
+    },
+    {
+      "id": "d14.r2", "title": "Dos camisetas", "kind": "guided",
+      "text": "In un negozio del centro una maglietta costa venti euro e due magliette costano trentacinque. Giulia ne prende due, paga con la carta e chiede lo scontrino. Poi mette le magliette nella borsa.",
+      "translation": "En una tienda del centro una camiseta cuesta veinte euros y dos camisetas cuestan treinta y cinco. Giulia toma dos, paga con tarjeta y pide el ticket. Luego pone las camisetas en el bolso.",
+      "glossary": [["ne prende due", "toma dos (de ellas)"], ["mette", "pone"], ["scontrino", "ticket"]],
+      "questions": [
+        ["¿Cuánto cuestan dos camisetas?", ["Treinta y cinco euros", "Cuarenta euros", "Veinte euros", "Quince euros"], 0, "detail", "«due magliette costano trentacinque»."],
+        ["¿Cómo paga Giulia?", ["Con tarjeta", "En efectivo", "Con el móvil", "No paga"], 0, "detail", "«paga con la carta»."],
+        ["¿Dónde pone las camisetas?", ["En el bolso", "En una bolsa de la tienda", "En el coche", "En la caja"], 0, "detail", "«nella borsa»."]
+      ]
+    },
+    {
+      "id": "d14.u1", "title": "En la estación", "kind": "unseen",
+      "text": "Il treno per Firenze parte tra dieci minuti. Non abbiamo ancora i biglietti, quindi dobbiamo comprarli subito. La biglietteria è in fondo al binario, accanto al bar, ma c'è molta fila. Per fortuna c'è anche una macchinetta automatica, vicino all'uscita.",
+      "translation": "El tren a Florencia sale dentro de diez minutos. Todavía no tenemos los billetes, así que tenemos que comprarlos enseguida. La taquilla está al fondo del andén, junto al bar, pero hay mucha cola. Por suerte también hay una máquina automática, cerca de la salida.",
+      "glossary": [["comprarli", "comprarlos"], ["biglietteria", "taquilla"], ["in fondo", "al fondo"], ["fila", "cola"], ["macchinetta automatica", "máquina automática"]],
+      "questions": [
+        ["¿Cuándo sale el tren?", ["Dentro de diez minutos", "Dentro de una hora", "Mañana", "Ahora mismo"], 0, "detail", "«parte tra dieci minuti»."],
+        ["¿Qué no tienen todavía?", ["Los billetes", "El equipaje", "La reserva del hotel", "El dinero"], 0, "detail", "«Non abbiamo ancora i biglietti»."],
+        ["¿Dónde está la taquilla?", ["Al fondo del andén, junto al bar", "Cerca de la salida", "En la plaza", "Dentro del tren"], 0, "detail", "«in fondo al binario, accanto al bar»."],
+        ["¿Qué problema hay en la taquilla?", ["Hay mucha cola", "Está cerrada", "No acepta tarjetas", "Está lejos de la ciudad"], 0, "detail", "«c'è molta fila»."],
+        ["¿Qué les conviene hacer?", ["Comprar en la máquina automática", "Esperar en la cola", "Perder el tren", "Volver a casa"], 0, "inference", "Hay poco tiempo, mucha cola y una máquina cerca de la salida."],
+        ["¿De qué trata el texto?", ["De comprar billetes antes de que salga un tren", "De una cena", "De un mensaje", "De una compra de ropa"], 0, "global", "Billetes de tren con prisa."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d14.t1", "title": "Al andén", "kind": "retry",
+    "text": "Il treno per Roma parte tra cinque minuti. Sara non ha ancora il biglietto, ma la macchinetta è vicino al bar. Lo compra subito e corre al binario.",
+    "translation": "El tren a Roma sale dentro de cinco minutos. Sara todavía no tiene el billete, pero la máquina está cerca del bar. Lo compra enseguida y corre al andén.",
+    "glossary": [["macchinetta", "máquina expendedora"], ["lo compra", "lo compra"], ["corre", "corre"]],
+    "questions": [
+      ["¿Cuándo sale el tren?", ["Dentro de cinco minutos", "Dentro de diez minutos", "Mañana", "Ya ha salido"], 0, "detail", "«tra cinque minuti»."],
+      ["¿Qué no tiene Sara todavía?", ["El billete", "El bolso", "El teléfono", "La reserva"], 0, "detail", "«non ha ancora il biglietto»."],
+      ["¿Dónde está la máquina?", ["Cerca del bar", "En el andén", "Delante del tren", "En la plaza"], 0, "detail", "«vicino al bar»."],
+      ["¿Qué se deduce?", ["Tiene mucha prisa", "Está tranquila", "No viaja", "Perdió el tren"], 0, "inference", "Compra «subito» y «corre»."],
+      ["¿De qué trata el texto?", ["De comprar un billete con prisa", "De una receta", "De una fiesta", "De una compra de ropa"], 0, "global", "Sara compra el billete y corre."]
+    ]
+  },
+  "oral": [
+    {"it": "Il treno parte tra dieci minuti.", "es": "El tren sale dentro de diez minutos."},
+    {"it": "Devo comprare il biglietto subito.", "es": "Tengo que comprar el billete enseguida."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["biglietto", "billete"], ["binario", "andén"], ["fila", "cola"], ["uscita", "salida"]], "explanation": "Estación y viajes.", "tags": ["estación"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «ancora» en «Non ho ancora il biglietto»?", "options": ["todavía", "nunca", "ya", "después"], "answer": 0, "explanation": "Non… ancora = todavía no.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «tra» en «tra dieci minuti»?", "options": ["dentro de", "hace", "durante", "sin"], "answer": 0, "explanation": "Tra / fra + tiempo = dentro de.", "tags": ["tiempo"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «llegar»", "answer": "arrivare", "explanation": "Arrivare = llegar.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «chiudere»", "answer": "cerrar", "explanation": "Chiudere = cerrar.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa (a + il)", "text": "Vado ___ mercato.", "answer": "al", "explanation": "a + il = al.", "tags": ["preposiciones"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa con potere", "text": "Io ___ venire domani.", "answer": "posso", "explanation": "Io posso.", "tags": ["potere"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga dovere: voi ___", "answer": "dovete", "explanation": "Voi dovete.", "tags": ["dovere"]},
+    {"block": "grammar", "type": "mcq", "prompt": "«Lo compro subito» significa…", "options": ["Lo compro enseguida", "Lo vendo enseguida", "Los compro", "Te lo compro"], "answer": 0, "explanation": "Lo = lo; subito = enseguida.", "tags": ["pronombres"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Vorrei un caffè senza zucchero", "Vorrei un caffè sono zucchero", "Voglio un caffè senza di zucchero io"], "answer": 0, "explanation": "Senza = sin.", "tags": ["vorrei"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «El tren sale dentro de diez minutos»", "tokens": ["Il", "treno", "parte", "tra", "dieci", "minuti"], "answer": "Il treno parte tra dieci minuti", "explanation": "Il treno parte tra dieci minuti.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Tengo que comprar el billete»", "answer": "Devo comprare il biglietto", "explanation": "Devo + infinitivo.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Il bar è accanto all'uscita» significa…", "options": ["El bar está junto a la salida", "El bar está lejos de la salida", "El bar está dentro de la salida", "El bar está detrás del tren"], "answer": 0, "explanation": "Accanto a = junto a.", "tags": ["lugar"]},
+    {"block": "practice", "type": "mcq", "prompt": "Una chaqueta de 50 euros con un descuento del 20 %. ¿Cuánto cuesta?", "options": ["40 euros", "30 euros", "45 euros", "20 euros"], "answer": 0, "explanation": "20 % de 50 = 10; 50 − 10 = 40.", "tags": ["cálculo"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Il treno parte tra dieci minuti.", "answer": "Il treno parte tra dieci minuti", "explanation": "Il treno parte tra dieci minuti.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Non ho ancora il biglietto.", "answer": "Non ho ancora il biglietto", "explanation": "Non ho ancora il biglietto.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «partire»?", "options": ["salir / partir", "llegar", "correr", "pasar"], "answer": 0, "explanation": "Partire = salir, partir.", "tags": ["verbos"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «por fin»", "answer": "finalmente", "explanation": "Finalmente = por fin.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Le scarpe? ___ compro oggi.", "answer": "Le", "explanation": "Le = las.", "tags": ["pronombres"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Noi ___ andare al cinema (podemos).", "answer": "possiamo", "explanation": "Noi possiamo.", "tags": ["potere"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["mercato", "mercado"], ["maglietta", "camiseta"], ["fratello", "hermano"], ["dopo", "después"]], "explanation": "Repaso de la semana.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Fra poco» significa…", "options": ["Dentro de poco", "Hace poco", "Muy poco", "Nunca"], "answer": 0, "explanation": "Fra poco = dentro de poco.", "tags": ["tiempo"]}
+  ]
+}

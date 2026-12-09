@@ -20,4 +20,4 @@ Estados: **aprobado** · **fallido** · **pendiente** (requiere fase 2) · **pen
 | C01 | Validador de contenido (IDs duplicados, refs, sin clave, opciones duplicadas, ciclos) | aprobado | `content.test.ts` |
 | UI01 | Sin desbordamiento horizontal a 390 px en todas las rutas | aprobado | script en navegador integrado, 2026‑12‑09 |
 | UI02 | Anchos 375/768/1440, teclado, foco, modo oscuro, movimiento reducido | parcial | ver PROGRESS.md |
-| F01–F07 | Pruebas físicas iPhone/Safari (PWA, push, bloqueo, offline) | pendiente de prueba física | requieren a Daniel y fase 2 |
+| F01–F07 | Pruebas físicas iPhone/Safari (PWA, push, bloqueo, offline) | parcial | 2026-12-09, según Daniel: PWA instalada en iPhone, vinculada con el servidor y **recibe notificaciones** (aviso de prueba). **Sin verificar aún:** aviso real del cron a su franja con el teléfono bloqueado, pulsar el aviso y que abra la siguiente tarea, sincronización Mac↔iPhone, modo avión. |

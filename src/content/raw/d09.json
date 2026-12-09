@@ -1,0 +1,122 @@
+{
+  "id": "d09", "day": 9,
+  "title": "Comida y menús",
+  "objective": "Leer menús, entender conversaciones en un restaurante y pedir con vorrei y prendo.",
+  "prerequisites": ["d08"], "minutes": 90,
+  "words": [
+    ["colazione", "desayuno", "Faccio colazione alle sette.", "Desayuno a las siete."],
+    ["pranzo", "comida (mediodía)", "A pranzo mangio la pasta.", "A mediodía como pasta."],
+    ["cena", "cena", "La cena è alle otto.", "La cena es a las ocho."],
+    ["carne", "carne", "Non mangio carne.", "No como carne."],
+    ["pesce", "pescado", "Il pesce è fresco.", "El pescado está fresco."],
+    ["verdura", "verdura", "Mangio molta verdura.", "Como mucha verdura."],
+    ["frutta", "fruta", "La frutta è buona.", "La fruta está rica."],
+    ["bicchiere", "vaso", "Un bicchiere d'acqua, per favore.", "Un vaso de agua, por favor."],
+    ["tavolo", "mesa", "Un tavolo per due.", "Una mesa para dos."],
+    ["menù", "carta / menú", "Il menù è in italiano.", "El menú está en italiano."],
+    ["cameriere", "camarero", "Il cameriere è gentile.", "El camarero es amable."],
+    ["conto", "cuenta", "Il conto, per favore.", "La cuenta, por favor."],
+    ["vorrei", "querría", "Vorrei un caffè.", "Querría un café."],
+    ["prendo", "tomo / pido", "Io prendo la pizza.", "Yo tomo la pizza."],
+    ["senza", "sin", "Un caffè senza zucchero.", "Un café sin azúcar."],
+    ["pagare", "pagar", "Posso pagare con la carta?", "¿Puedo pagar con tarjeta?"],
+    ["caffè", "café", "Un caffè, grazie.", "Un café, gracias."],
+    ["buon appetito", "que aproveche", "Buon appetito a tutti!", "¡Que aproveche a todos!"]
+  ],
+  "explanation": {
+    "title": "Pedir en un restaurante: vorrei, prendo y il conto",
+    "body": [
+      "1) Para pedir con educación: «Vorrei…» (querría…) o «Prendo…» (tomo…). «Vorrei una pizza, per favore.» / «Io prendo il pesce.»",
+      "2) Para decir lo que no comes: «Non mangio carne» (no como carne). El adjetivo que acompaña a un plato concuerda: «una pasta buona», «un caffè buono».",
+      "3) «Senza» = sin, «con» = con: «un caffè senza zucchero», «pasta con le verdure».",
+      "4) Frases típicas: «Un tavolo per due» (una mesa para dos), «Il conto, per favore» (la cuenta, por favor), «Posso pagare con la carta?» (¿Puedo pagar con tarjeta?).",
+      "5) Al leer un menú, busca primero la categoría (antipasti, primi, secondi, dolci) y luego los ingredientes con los cognados: pomodoro, formaggio, verdure, pesce."
+    ],
+    "examples": [
+      {"it": "Vorrei una pasta al pomodoro.", "es": "Querría una pasta con tomate."},
+      {"it": "Io prendo il pesce con la verdura.", "es": "Yo tomo el pescado con verdura."},
+      {"it": "Un caffè senza zucchero, per favore.", "es": "Un café sin azúcar, por favor."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d09.r1", "title": "Al restaurante", "kind": "guided",
+      "text": "Marco e Anna sono al ristorante. Il cameriere porta il menù. Anna prende il pesce con la verdura. Marco vuole la carne, ma oggi non c'è. Allora prende una pasta.",
+      "translation": "Marco y Anna están en el restaurante. El camarero trae el menú. Anna toma el pescado con verdura. Marco quiere carne, pero hoy no hay. Entonces toma una pasta.",
+      "glossary": [["cameriere", "camarero"], ["menù", "carta / menú"], ["non c'è", "no hay"], ["allora", "entonces"]],
+      "questions": [
+        ["¿Quién trae el menú?", ["El camarero", "Anna", "Marco", "El cocinero"], 0, "detail", "«Il cameriere porta il menù»."],
+        ["¿Qué pide Anna?", ["Pescado con verdura", "Carne", "Pasta", "Fruta"], 0, "detail", "«prende il pesce con la verdura»."],
+        ["¿Por qué Marco pide pasta?", ["Hoy no hay carne", "No tiene hambre", "Es vegetariano", "Es más barata"], 0, "inference", "«vuole la carne, ma oggi non c'è. Allora prende una pasta»."]
+      ]
+    },
+    {
+      "id": "d09.r2", "title": "El desayuno", "kind": "guided",
+      "text": "La mattina faccio colazione al bar. Prendo un caffè e un cornetto. Non metto zucchero, perché mi piace il caffè amaro. Poi pago il conto e vado a lavorare.",
+      "translation": "Por la mañana desayuno en el bar. Tomo un café y un cruasán. No pongo azúcar, porque me gusta el café amargo. Luego pago la cuenta y voy a trabajar.",
+      "glossary": [["cornetto", "cruasán"], ["zucchero", "azúcar"], ["amaro", "amargo"], ["pago il conto", "pago la cuenta"]],
+      "questions": [
+        ["¿Dónde desayuna?", ["En el bar", "En casa", "En la oficina", "En un restaurante"], 0, "detail", "«faccio colazione al bar»."],
+        ["¿Pone azúcar al café?", ["No", "Sí, mucho", "A veces", "Solo en casa"], 0, "detail", "«Non metto zucchero»."],
+        ["¿Qué hace después de pagar?", ["Va a trabajar", "Vuelve a casa", "Va al mercado", "Duerme"], 0, "detail", "«vado a lavorare»."]
+      ]
+    },
+    {
+      "id": "d09.u1", "title": "Cena en familia", "kind": "unseen",
+      "text": "Stasera la famiglia di Giulia cena a casa. La mamma prepara il pesce con la verdura e il papà compra il pane e la frutta. Giulia non mangia il pesce, quindi per lei c'è una pasta. Alle otto sono tutti a tavola.",
+      "translation": "Esta noche la familia de Giulia cena en casa. La madre prepara pescado con verdura y el padre compra el pan y la fruta. Giulia no come pescado, así que para ella hay pasta. A las ocho están todos a la mesa.",
+      "glossary": [["stasera", "esta noche"], ["compra", "compra"], ["tutti a tavola", "todos a la mesa"]],
+      "questions": [
+        ["¿Quién prepara la cena?", ["La madre", "El padre", "Giulia", "Un cocinero"], 0, "detail", "«La mamma prepara»."],
+        ["¿Qué compra el padre?", ["Pan y fruta", "Pescado", "Verdura", "Pasta"], 0, "detail", "«compra il pane e la frutta»."],
+        ["¿A qué hora están todos a la mesa?", ["A las ocho", "A las siete", "A las nueve", "A las seis"], 0, "detail", "«Alle otto»."],
+        ["¿Qué no come Giulia?", ["Pescado", "Pasta", "Fruta", "Pan"], 0, "detail", "«Giulia non mangia il pesce»."],
+        ["¿Qué cenará Giulia?", ["Pasta", "Pescado", "Solo fruta", "Nada"], 0, "inference", "«per lei c'è una pasta»."],
+        ["¿De qué trata el texto?", ["De una cena familiar", "De un menú de restaurante", "De un viaje", "De una compra de ropa"], 0, "global", "Una cena en casa de Giulia."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d09.t1", "title": "La comida de Paolo", "kind": "retry",
+    "text": "A pranzo Paolo va in un piccolo ristorante vicino all'ufficio. Prende un'insalata e un bicchiere d'acqua. Alla fine chiede il conto al cameriere e paga con la carta.",
+    "translation": "A mediodía Paolo va a un restaurante pequeño cerca de la oficina. Toma una ensalada y un vaso de agua. Al final pide la cuenta al camarero y paga con tarjeta.",
+    "glossary": [["insalata", "ensalada"], ["alla fine", "al final"], ["chiede il conto", "pide la cuenta"], ["carta", "tarjeta"]],
+    "questions": [
+      ["¿Dónde come Paolo?", ["En un restaurante cerca de la oficina", "En casa", "En el parque", "En la oficina"], 0, "detail", "«un piccolo ristorante vicino all'ufficio»."],
+      ["¿Qué toma?", ["Una ensalada y un vaso de agua", "Pasta y vino", "Carne", "Pescado y café"], 0, "detail", "«un'insalata e un bicchiere d'acqua»."],
+      ["¿A quién pide la cuenta?", ["Al camarero", "A un amigo", "A su jefe", "Al cocinero"], 0, "detail", "«chiede il conto al cameriere»."],
+      ["¿Cómo paga?", ["Con tarjeta", "En efectivo", "No paga", "Con el móvil"], 0, "detail", "«paga con la carta»."],
+      ["¿De qué trata el texto?", ["De una comida en un restaurante", "De una receta", "De un viaje", "De una cena familiar"], 0, "global", "La comida de Paolo."]
+    ]
+  },
+  "oral": [
+    {"it": "Vorrei un caffè, per favore.", "es": "Querría un café, por favor."},
+    {"it": "Il conto, per favore.", "es": "La cuenta, por favor."}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["carne", "carne"], ["pesce", "pescado"], ["frutta", "fruta"], ["verdura", "verdura"]], "explanation": "Alimentos.", "tags": ["comida"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «cameriere»?", "options": ["camarero", "cocinero", "cliente", "cuenta"], "answer": 0, "explanation": "Il cameriere = el camarero.", "tags": ["restaurante"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «senza»?", "options": ["sin", "con", "más", "casi"], "answer": 0, "explanation": "Senza = sin; con = con.", "tags": ["conectores"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «cuenta»", "answer": "conto", "variants": ["il conto"], "explanation": "Il conto = la cuenta.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «bicchiere»", "answer": "vaso", "variants": ["un vaso"], "explanation": "Un bicchiere = un vaso.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "___ un caffè, per favore.", "answer": "Vorrei", "explanation": "Vorrei = querría (pedir con educación).", "tags": ["vorrei"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Un caffè ___ zucchero.", "answer": "senza", "explanation": "Senza = sin.", "tags": ["senza"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga prendere: io ___", "answer": "prendo", "explanation": "Io prendo, tu prendi, lui prende.", "tags": ["presente"]},
+    {"block": "grammar", "type": "mcq", "prompt": "¿Cómo se dice «No como carne»?", "options": ["Non mangio carne", "Mangio non carne", "Non sono carne", "Ho non carne"], "answer": 0, "explanation": "Non delante del verbo.", "tags": ["negación"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Vorrei una pizza, per favore", "Vorrei pizza una, per favore", "Io vorrei sono una pizza"], "answer": 0, "explanation": "Vorrei + artículo + nombre.", "tags": ["vorrei"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «Una mesa para dos, por favor»", "tokens": ["Un", "tavolo", "per", "due", "per", "favore"], "answer": "Un tavolo per due per favore", "explanation": "Un tavolo per due, per favore.", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Querría un vaso de agua»", "answer": "Vorrei un bicchiere d'acqua", "variants": ["Vorrei un bicchiere di acqua"], "explanation": "Vorrei un bicchiere d'acqua.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Pasta con le verdure» significa…", "options": ["Pasta con verduras", "Pasta sin verduras", "Verduras sin pasta", "Pasta y carne"], "answer": 0, "explanation": "Con = con.", "tags": ["lectura"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Non mangio il pesce» significa…", "options": ["No como pescado", "Como mucho pescado", "Quiero pescado", "El pescado es bueno"], "answer": 0, "explanation": "Non mangio = no como.", "tags": ["negación"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Il conto, per favore.", "answer": "Il conto per favore", "explanation": "Il conto, per favore.", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Io prendo il pesce.", "answer": "Io prendo il pesce", "explanation": "Io prendo il pesce.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «pranzo»?", "options": ["comida de mediodía", "desayuno", "cena", "cuenta"], "answer": 0, "explanation": "Pranzo = comida de mediodía.", "tags": ["comida"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «fruta»", "answer": "frutta", "explanation": "La frutta = la fruta.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Io ___ la pasta (tomo).", "answer": "prendo", "explanation": "Io prendo.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Un tavolo ___ due.", "answer": "per", "explanation": "Per due = para dos.", "tags": ["preposiciones"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["colazione", "desayuno"], ["pranzo", "comida"], ["cena", "cena"], ["caffè", "café"]], "explanation": "Comidas del día.", "tags": ["comida"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Buon appetito» se dice…", "options": ["Antes de comer", "Al despedirse", "Al pagar", "Al llegar"], "answer": 0, "explanation": "Equivale a «que aproveche».", "tags": ["expresiones"]}
+  ]
+}

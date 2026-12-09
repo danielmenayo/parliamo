@@ -1,0 +1,122 @@
+{
+  "id": "d10", "day": 10,
+  "title": "Compras y precios",
+  "objective": "Entender precios, descuentos y conversaciones en una tienda, y preguntar cuánto cuesta algo.",
+  "prerequisites": ["d09"], "minutes": 90,
+  "words": [
+    ["prezzo", "precio", "Il prezzo è alto.", "El precio es alto."],
+    ["costa", "cuesta", "Quanto costa questa borsa?", "¿Cuánto cuesta este bolso?"],
+    ["euro", "euro", "Costa dieci euro.", "Cuesta diez euros."],
+    ["caro", "caro", "Questo telefono è caro.", "Este teléfono es caro."],
+    ["economico", "barato", "Il ristorante è economico.", "El restaurante es barato."],
+    ["sconto", "descuento", "Oggi c'è uno sconto.", "Hoy hay un descuento."],
+    ["giacca", "chaqueta", "Voglio provare la giacca.", "Quiero probarme la chaqueta."],
+    ["scarpe", "zapatos", "Le scarpe sono nuove.", "Los zapatos son nuevos."],
+    ["taglia", "talla", "Che taglia porti?", "¿Qué talla usas?"],
+    ["cassa", "caja", "Si paga alla cassa.", "Se paga en la caja."],
+    ["contanti", "efectivo", "Pago in contanti.", "Pago en efectivo."],
+    ["scontrino", "ticket / recibo", "Vorrei lo scontrino.", "Querría el ticket."],
+    ["saldi", "rebajas", "Ci sono i saldi.", "Hay rebajas."],
+    ["provare", "probar(se)", "Posso provare questa giacca?", "¿Puedo probarme esta chaqueta?"],
+    ["comprare", "comprar", "Voglio comprare un regalo.", "Quiero comprar un regalo."],
+    ["totale", "total", "Il totale è venti euro.", "El total es veinte euros."],
+    ["regalo", "regalo", "È un regalo per mia madre.", "Es un regalo para mi madre."],
+    ["troppo", "demasiado", "È troppo caro.", "Es demasiado caro."]
+  ],
+  "explanation": {
+    "title": "Preguntar y entender precios: quanto costa / quanto costano",
+    "body": [
+      "1) Para un solo objeto: «Quanto costa?» (costa). Para varios: «Quanto costano?» (costano). «Quanto costa questa giacca?» / «Quanto costano queste scarpe?».",
+      "2) Demostrativos: questo / questa (este / esta), questi / queste (estos / estas). Concuerdan con el nombre: questo telefono, questa giacca, queste scarpe.",
+      "3) Los precios van con la palabra euro: «cinquanta euro». Con descuento: «uno sconto del venti per cento» = un descuento del 20 %. Para calcular: 50 € − 20 % = 40 €.",
+      "4) Pagar: «Pago in contanti» (en efectivo), «Posso pagare con la carta?» (con tarjeta), «Vorrei lo scontrino» (el ticket).",
+      "5) Al leer, busca las cifras y la palabra que las acompaña (euro, per cento, sconto) antes de leer el resto: te dan el significado global."
+    ],
+    "examples": [
+      {"it": "Quanto costa questa giacca?", "es": "¿Cuánto cuesta esta chaqueta?"},
+      {"it": "Queste scarpe costano ottanta euro.", "es": "Estos zapatos cuestan ochenta euros."},
+      {"it": "Pago in contanti, grazie.", "es": "Pago en efectivo, gracias."}
+    ]
+  },
+  "readings": [
+    {
+      "id": "d10.r1", "title": "En la tienda de ropa", "kind": "guided",
+      "text": "Lucia entra in un negozio di abbigliamento. Vuole provare una giacca blu. La giacca costa sessanta euro, ma oggi c'è uno sconto del dieci per cento. Lucia la compra e paga alla cassa.",
+      "translation": "Lucia entra en una tienda de ropa. Quiere probarse una chaqueta azul. La chaqueta cuesta sesenta euros, pero hoy hay un descuento del diez por ciento. Lucia la compra y paga en la caja.",
+      "glossary": [["negozio di abbigliamento", "tienda de ropa"], ["provare", "probarse"], ["sconto", "descuento"], ["cassa", "caja"]],
+      "questions": [
+        ["¿Qué quiere probarse Lucia?", ["Una chaqueta azul", "Unos zapatos", "Una camiseta", "Un abrigo"], 0, "detail", "«provare una giacca blu»."],
+        ["¿Cuánto cuesta con el descuento?", ["54 euros", "60 euros", "50 euros", "6 euros"], 0, "inference", "60 € − 10 % = 54 €."],
+        ["¿Dónde paga?", ["En la caja", "En la puerta", "En casa", "En el banco"], 0, "detail", "«paga alla cassa»."]
+      ]
+    },
+    {
+      "id": "d10.r2", "title": "Unos zapatos caros", "kind": "guided",
+      "text": "Queste scarpe costano ottanta euro. Sono belle, ma troppo care per Marco. Nel negozio accanto ci sono scarpe più economiche, a quaranta euro. Alla fine Marco compra le scarpe economiche.",
+      "translation": "Estos zapatos cuestan ochenta euros. Son bonitos, pero demasiado caros para Marco. En la tienda de al lado hay zapatos más baratos, a cuarenta euros. Al final Marco compra los zapatos baratos.",
+      "glossary": [["troppo care", "demasiado caras"], ["più economiche", "más baratas"], ["alla fine", "al final"]],
+      "questions": [
+        ["¿Cuánto cuestan los primeros zapatos?", ["Ochenta euros", "Cuarenta euros", "Sesenta euros", "Veinte euros"], 0, "detail", "«ottanta euro»."],
+        ["¿Por qué Marco no los compra?", ["Son demasiado caros", "No le gustan", "No hay su talla", "Están cerrados"], 0, "detail", "«troppo care per Marco»."],
+        ["¿Dónde compra los zapatos?", ["En la tienda de al lado", "En la primera tienda", "En casa", "En internet"], 0, "detail", "«Nel negozio accanto»."]
+      ]
+    },
+    {
+      "id": "d10.u1", "title": "Las rebajas", "kind": "unseen",
+      "text": "Durante i saldi molti negozi del centro vendono i vestiti con lo sconto. Anna cerca un cappotto: costa centoventi euro, ma con il trenta per cento di sconto ne costa ottantaquattro. Paga in contanti e chiede lo scontrino, perché vuole cambiare il cappotto se non va bene.",
+      "translation": "Durante las rebajas muchas tiendas del centro venden la ropa con descuento. Anna busca un abrigo: cuesta ciento veinte euros, pero con el treinta por ciento de descuento cuesta ochenta y cuatro. Paga en efectivo y pide el ticket, porque quiere cambiar el abrigo si no le va bien.",
+      "glossary": [["saldi", "rebajas"], ["vestiti", "ropa"], ["cappotto", "abrigo"], ["in contanti", "en efectivo"], ["cambiare", "cambiar"]],
+      "questions": [
+        ["¿Qué busca Anna?", ["Un abrigo", "Unos zapatos", "Una chaqueta", "Un bolso"], 0, "detail", "«cerca un cappotto»."],
+        ["¿Cuánto cuesta con el descuento?", ["84 euros", "120 euros", "90 euros", "36 euros"], 0, "detail", "«ne costa ottantaquattro»."],
+        ["¿Cómo paga?", ["En efectivo", "Con tarjeta", "Con el móvil", "No paga"], 0, "detail", "«Paga in contanti»."],
+        ["¿Qué pide después de pagar?", ["El ticket", "Una bolsa", "Una talla mayor", "Un descuento"], 0, "detail", "«chiede lo scontrino»."],
+        ["¿Por qué pide el ticket?", ["Para poder cambiar el abrigo si no le va bien", "Porque es obligatorio", "Para pagar menos", "Para regalarlo"], 0, "inference", "«vuole cambiare il cappotto se non va bene»."],
+        ["¿De qué trata el texto?", ["De una compra durante las rebajas", "De una receta", "De un viaje", "De un trabajo"], 0, "global", "Anna compra un abrigo en rebajas."]
+      ]
+    }
+  ],
+  "retryReading": {
+    "id": "d10.t1", "title": "Una camiseta para el hermano", "kind": "retry",
+    "text": "Paolo cerca una maglietta per il fratello. Costa venti euro, ma con lo sconto del cinquanta per cento ne costa dieci. Paga con la carta e chiede lo scontrino.",
+    "translation": "Paolo busca una camiseta para su hermano. Cuesta veinte euros, pero con el descuento del cincuenta por ciento cuesta diez. Paga con tarjeta y pide el ticket.",
+    "glossary": [["maglietta", "camiseta"], ["fratello", "hermano"], ["cinquanta per cento", "cincuenta por ciento"]],
+    "questions": [
+      ["¿Para quién es la camiseta?", ["Para su hermano", "Para su padre", "Para él", "Para un amigo"], 0, "detail", "«per il fratello»."],
+      ["¿Cuánto cuesta con el descuento?", ["Diez euros", "Veinte euros", "Cinco euros", "Quince euros"], 0, "detail", "«ne costa dieci»."],
+      ["¿Cómo paga?", ["Con tarjeta", "En efectivo", "No paga", "Con un cheque"], 0, "detail", "«con la carta»."],
+      ["¿Qué se deduce?", ["Ahorra la mitad del precio", "Paga el precio completo", "No compra nada", "Es muy caro"], 0, "inference", "50 % de descuento: de 20 a 10 euros."],
+      ["¿De qué trata el texto?", ["De la compra de un regalo", "De una cena", "De un viaje", "De una receta"], 0, "global", "Paolo compra una camiseta."]
+    ]
+  },
+  "oral": [
+    {"it": "Quanto costa questa giacca?", "es": "¿Cuánto cuesta esta chaqueta?"},
+    {"it": "Posso pagare con la carta?", "es": "¿Puedo pagar con tarjeta?"}
+  ],
+  "exercises": [
+    {"block": "vocab", "type": "match", "prompt": "Relaciona", "pairs": [["prezzo", "precio"], ["sconto", "descuento"], ["scarpe", "zapatos"], ["giacca", "chaqueta"]], "explanation": "Compras.", "tags": ["compras"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «caro»?", "options": ["caro", "barato", "grande", "nuevo"], "answer": 0, "explanation": "Caro = caro (de precio alto); economico = barato.", "tags": ["precios"]},
+    {"block": "vocab", "type": "mcq", "prompt": "¿Qué significa «cassa»?", "options": ["caja", "casa", "calle", "talla"], "answer": 0, "explanation": "La cassa = la caja. No es «casa».", "tags": ["falso amigo"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en italiano: «descuento»", "answer": "sconto", "variants": ["lo sconto"], "explanation": "Lo sconto = el descuento.", "tags": ["vocab"]},
+    {"block": "vocab", "type": "translate", "prompt": "Escribe en español: «scontrino»", "answer": "ticket", "variants": ["recibo", "tique", "el ticket"], "explanation": "Lo scontrino = el ticket de compra.", "tags": ["vocab"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Quanto ___ questa giacca?", "answer": "costa", "explanation": "Un objeto singular: costa.", "tags": ["costare"]},
+    {"block": "grammar", "type": "cloze", "prompt": "Completa", "text": "Quanto ___ queste scarpe?", "answer": "costano", "explanation": "Varios objetos: costano.", "tags": ["costare"]},
+    {"block": "grammar", "type": "conjugate", "prompt": "Conjuga comprare: noi ___", "answer": "compriamo", "explanation": "Noi compriamo.", "tags": ["presente"]},
+    {"block": "grammar", "type": "mcq", "prompt": "Plural de «questa giacca»:", "options": ["queste giacche", "questi giacche", "queste giacca", "quelle giacci"], "answer": 0, "explanation": "giacca → giacche (ca → che).", "tags": ["plurales"]},
+    {"block": "grammar", "type": "error", "prompt": "¿Cuál es correcta?", "options": ["Quanto costano queste scarpe?", "Quanto costa queste scarpe?", "Quanto costano questa scarpe?"], "answer": 0, "explanation": "Verbo y demostrativo en plural.", "tags": ["costare"]},
+    {"block": "practice", "type": "order", "prompt": "Ordena: «¿Cuánto cuesta esta chaqueta?»", "tokens": ["Quanto", "costa", "questa", "giacca"], "answer": "Quanto costa questa giacca", "explanation": "Quanto costa questa giacca?", "tags": ["orden"]},
+    {"block": "practice", "type": "translate", "prompt": "Traduce al italiano: «Querría pagar con tarjeta»", "answer": "Vorrei pagare con la carta", "variants": ["Vorrei pagare con carta"], "explanation": "Vorrei pagare con la carta.", "tags": ["producción"]},
+    {"block": "practice", "type": "mcq", "prompt": "Una camiseta cuesta 40 euros con un descuento del 50 %. ¿Cuánto pagas?", "options": ["20 euros", "40 euros", "10 euros", "30 euros"], "answer": 0, "explanation": "La mitad de 40 es 20.", "tags": ["cálculo"]},
+    {"block": "practice", "type": "mcq", "prompt": "«Uno sconto del venti per cento» significa…", "options": ["Un descuento del 20 %", "Un descuento de 20 euros", "Un aumento del 20 %", "Veinte tiendas"], "answer": 0, "explanation": "Per cento = por ciento.", "tags": ["precios"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Quanto costa questa giacca?", "answer": "Quanto costa questa giacca", "explanation": "Quanto costa questa giacca?", "tags": ["dictado"]},
+    {"block": "listen", "type": "dictation", "prompt": "Escucha y escribe lo que oyes", "text": "Pago alla cassa.", "answer": "Pago alla cassa", "explanation": "Pago alla cassa.", "tags": ["dictado"]}
+  ],
+  "reinforcement": [
+    {"block": "reinforce", "type": "mcq", "prompt": "¿Qué significa «scarpe»?", "options": ["zapatos", "camisetas", "bolsos", "tiendas"], "answer": 0, "explanation": "Le scarpe = los zapatos.", "tags": ["compras"]},
+    {"block": "reinforce", "type": "translate", "prompt": "Escribe en italiano: «barato»", "answer": "economico", "explanation": "Economico = barato.", "tags": ["vocab"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Io ___ in contanti (pago).", "answer": "pago", "explanation": "Io pago.", "tags": ["presente"]},
+    {"block": "reinforce", "type": "cloze", "prompt": "Completa", "text": "Quanto ___ questi libri?", "answer": "costano", "explanation": "Libri es plural.", "tags": ["costare"]},
+    {"block": "reinforce", "type": "match", "prompt": "Relaciona", "pairs": [["contanti", "efectivo"], ["saldi", "rebajas"], ["taglia", "talla"], ["regalo", "regalo"]], "explanation": "Vocabulario de tienda.", "tags": ["compras"]},
+    {"block": "reinforce", "type": "mcq", "prompt": "«Il totale è venti euro» significa…", "options": ["El total es veinte euros", "Cuesta veinte euros cada uno", "Hay un descuento de veinte euros", "Faltan veinte euros"], "answer": 0, "explanation": "Totale = total.", "tags": ["precios"]}
+  ]
+}
